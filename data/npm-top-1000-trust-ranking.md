@@ -1,6 +1,6 @@
 # NPM Top 1000 - Trust Score Ranking
 
-- Generated at: 2026-11-28T06:00:03.494Z
+- Generated at: 2026-11-29T05:15:10.070Z
 - Input packages: 1000
 - Ranked packages: 1000
 - Errors: 0
@@ -18,12 +18,12 @@
 | 7 | @nrwl/js | 19.8.4 | 89.25 | 95 |
 | 8 | diff-sequences | 29.6.3 | 89 | 95 |
 | 9 | rxjs | 7.8.2 | 88.75 | 95 |
-| 10 | prismjs | 1.30.0 | 88.5 | 95 |
-| 11 | @babel/plugin-transform-dotall-regex | 8.0.1 | 88.49 | 95 |
-| 12 | @babel/plugin-transform-typeof-symbol | 8.0.1 | 88.49 | 95 |
-| 13 | @babel/plugin-transform-react-inline-elements | 8.0.1 | 88.49 | 95 |
-| 14 | @babel/plugin-syntax-typescript | 8.0.3 | 88.36 | 95 |
-| 15 | zustand | 5.1.0 | 88.3 | 95 |
+| 10 | @babel/plugin-transform-dotall-regex | 8.0.1 | 88.51 | 95 |
+| 11 | @babel/plugin-transform-typeof-symbol | 8.0.1 | 88.51 | 95 |
+| 12 | @babel/plugin-transform-react-inline-elements | 8.0.1 | 88.51 | 95 |
+| 13 | prismjs | 1.30.0 | 88.5 | 95 |
+| 14 | @babel/plugin-syntax-typescript | 8.0.3 | 88.37 | 95 |
+| 15 | zustand | 5.1.0 | 88.31 | 95 |
 | 16 | @storybook/channel-websocket | 7.6.17 | 88.25 | 95 |
 | 17 | @nrwl/tao | 19.8.4 | 88 | 95 |
 | 18 | @nrwl/cli | 15.9.3 | 88 | 95 |
