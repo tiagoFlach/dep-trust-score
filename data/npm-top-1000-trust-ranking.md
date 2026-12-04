@@ -1,6 +1,6 @@
 # NPM Top 1000 - Trust Score Ranking
 
-- Generated at: 2026-12-03T23:24:14.720Z
+- Generated at: 2026-12-04T12:39:50.794Z
 - Input packages: 1000
 - Ranked packages: 1000
 - Errors: 0
@@ -27,5 +27,5 @@
 | 16 | @nrwl/react | 19.8.4 | 88 | 95 |
 | 17 | react-select | 5.10.2 | 87.75 | 95 |
 | 18 | @vue/cli-plugin-typescript | 5.0.9 | 87.75 | 95 |
-| 19 | graphql | 17.1.0 | 87.65 | 95 |
-| 20 | react-native-gradle-plugin | 0.71.19 | 87.5 | 95 |
+| 19 | graphql | 17.1.0 | 87.66 | 95 |
+| 20 | @docusaurus/utils-common | 3.10.2 | 87.51 | 95 |
