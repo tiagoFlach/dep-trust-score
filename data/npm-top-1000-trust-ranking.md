@@ -1,6 +1,6 @@
 # NPM Top 1000 - Trust Score Ranking
 
-- Generated at: 2026-12-08T09:34:13.304Z
+- Generated at: 2026-12-09T09:14:25.416Z
 - Input packages: 1000
 - Ranked packages: 1000
 - Errors: 0
@@ -18,14 +18,14 @@
 | 7 | diff-sequences | 29.6.3 | 89 | 95 |
 | 8 | rxjs | 7.8.2 | 88.75 | 95 |
 | 9 | prismjs | 1.30.0 | 88.5 | 95 |
-| 10 | zustand | 5.1.0 | 88.44 | 95 |
+| 10 | zustand | 5.1.0 | 88.45 | 95 |
 | 11 | @storybook/channel-websocket | 7.6.17 | 88.25 | 95 |
-| 12 | @nrwl/tao | 19.8.4 | 88 | 95 |
-| 13 | @nrwl/cli | 15.9.3 | 88 | 95 |
-| 14 | @nrwl/jest | 19.8.4 | 88 | 95 |
-| 15 | @nrwl/storybook | 19.8.4 | 88 | 95 |
-| 16 | @nrwl/react | 19.8.4 | 88 | 95 |
-| 17 | react-select | 5.10.2 | 87.75 | 95 |
-| 18 | @vue/cli-plugin-typescript | 5.0.9 | 87.75 | 95 |
-| 19 | graphql | 17.1.0 | 87.71 | 95 |
-| 20 | @docusaurus/utils-common | 3.10.2 | 87.56 | 95 |
+| 12 | mjml-migrate | 4.18.0 | 88.25 | 95 |
+| 13 | @nrwl/tao | 19.8.4 | 88 | 95 |
+| 14 | @nrwl/cli | 15.9.3 | 88 | 95 |
+| 15 | @nrwl/jest | 19.8.4 | 88 | 95 |
+| 16 | @nrwl/storybook | 19.8.4 | 88 | 95 |
+| 17 | @nrwl/react | 19.8.4 | 88 | 95 |
+| 18 | react-select | 5.10.2 | 87.75 | 95 |
+| 19 | @vue/cli-plugin-typescript | 5.0.9 | 87.75 | 95 |
+| 20 | graphql | 17.1.0 | 87.72 | 95 |
