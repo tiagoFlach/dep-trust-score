@@ -1,6 +1,6 @@
 # NPM Top 1000 - Trust Score Ranking
 
-- Generated at: 2026-12-10T12:40:48.910Z
+- Generated at: 2026-12-11T13:21:49.265Z
 - Input packages: 1000
 - Ranked packages: 1000
 - Errors: 0
@@ -18,7 +18,7 @@
 | 7 | diff-sequences | 29.6.3 | 89 | 95 |
 | 8 | rxjs | 7.8.2 | 88.75 | 95 |
 | 9 | prismjs | 1.30.0 | 88.5 | 95 |
-| 10 | zustand | 5.1.0 | 88.46 | 95 |
+| 10 | zustand | 5.1.0 | 88.48 | 95 |
 | 11 | @storybook/channel-websocket | 7.6.17 | 88.25 | 95 |
 | 12 | mjml-migrate | 4.18.0 | 88.25 | 95 |
 | 13 | @nrwl/tao | 19.8.4 | 88 | 95 |
@@ -26,6 +26,6 @@
 | 15 | @nrwl/jest | 19.8.4 | 88 | 95 |
 | 16 | @nrwl/storybook | 19.8.4 | 88 | 95 |
 | 17 | @nrwl/react | 19.8.4 | 88 | 95 |
-| 18 | react-select | 5.10.2 | 87.75 | 95 |
-| 19 | @vue/cli-plugin-typescript | 5.0.9 | 87.75 | 95 |
-| 20 | graphql | 17.1.0 | 87.74 | 95 |
+| 18 | graphql | 17.1.0 | 87.75 | 95 |
+| 19 | react-select | 5.10.2 | 87.75 | 95 |
+| 20 | @vue/cli-plugin-typescript | 5.0.9 | 87.75 | 95 |
