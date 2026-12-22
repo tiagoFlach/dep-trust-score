@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T03:44:35.034Z",
+  "generatedAt": "2026-12-22T05:17:33.337Z",
   "sourceList": "/home/runner/work/dep-trust-score/dep-trust-score/data/npm-top-1000-popular.txt",
   "totalInput": 1000,
   "totalRanked": 1000,
@@ -56,50 +56,50 @@
     },
     {
       "rank": 8,
-      "package": "zustand",
-      "version": "5.1.0",
-      "trustScore": 88.61,
-      "confidence": 95
-    },
-    {
-      "rank": 9,
       "package": "prismjs",
       "version": "1.30.0",
       "trustScore": 88.5,
       "confidence": 95
     },
     {
-      "rank": 10,
+      "rank": 9,
       "package": "@storybook/channel-websocket",
       "version": "7.6.17",
       "trustScore": 88.25,
       "confidence": 95
     },
     {
-      "rank": 11,
+      "rank": 10,
       "package": "mjml-migrate",
       "version": "4.18.0",
       "trustScore": 88.25,
       "confidence": 95
     },
     {
-      "rank": 12,
+      "rank": 11,
       "package": "@nrwl/tao",
       "version": "19.8.4",
       "trustScore": 88,
       "confidence": 95
     },
     {
-      "rank": 13,
+      "rank": 12,
       "package": "@nrwl/cli",
       "version": "15.9.3",
       "trustScore": 88,
       "confidence": 95
     },
     {
-      "rank": 14,
+      "rank": 13,
       "package": "@nrwl/jest",
       "version": "19.8.4",
+      "trustScore": 88,
+      "confidence": 95
+    },
+    {
+      "rank": 14,
+      "package": "zustand",
+      "version": "5.1.1",
       "trustScore": 88,
       "confidence": 95
     },
@@ -121,7 +121,7 @@
       "rank": 17,
       "package": "graphql",
       "version": "17.1.0",
-      "trustScore": 87.88,
+      "trustScore": 87.9,
       "confidence": 95
     },
     {
@@ -142,14 +142,14 @@
       "rank": 20,
       "package": "@docusaurus/utils-common",
       "version": "3.10.2",
-      "trustScore": 87.74,
+      "trustScore": 87.75,
       "confidence": 95
     },
     {
       "rank": 21,
       "package": "jest",
       "version": "30.5.2",
-      "trustScore": 87.53,
+      "trustScore": 87.55,
       "confidence": 95
     },
     {
@@ -170,55 +170,55 @@
       "rank": 24,
       "package": "mobx",
       "version": "7.1.8",
-      "trustScore": 87.33,
+      "trustScore": 87.35,
       "confidence": 95
     },
     {
       "rank": 25,
-      "package": "@babel/plugin-transform-typeof-symbol",
+      "package": "@babel/plugin-transform-dotall-regex",
       "version": "8.1.5",
-      "trustScore": 87.25,
+      "trustScore": 87.27,
       "confidence": 95
     },
     {
       "rank": 26,
-      "package": "@babel/plugin-transform-dotall-regex",
+      "package": "@babel/plugin-transform-typeof-symbol",
       "version": "8.1.5",
-      "trustScore": 87.25,
+      "trustScore": 87.27,
       "confidence": 95
     },
     {
       "rank": 27,
-      "package": "@babel/plugin-proposal-json-strings",
-      "version": "7.18.6",
-      "trustScore": 87.25,
+      "package": "@babel/plugin-transform-react-display-name",
+      "version": "8.1.5",
+      "trustScore": 87.27,
       "confidence": 95
     },
     {
       "rank": 28,
-      "package": "@babel/plugin-transform-react-display-name",
+      "package": "@babel/plugin-syntax-typescript",
       "version": "8.1.5",
-      "trustScore": 87.25,
+      "trustScore": 87.27,
       "confidence": 95
     },
     {
       "rank": 29,
-      "package": "@babel/plugin-syntax-typescript",
+      "package": "@babel/plugin-transform-react-constant-elements",
       "version": "8.1.5",
-      "trustScore": 87.25,
+      "trustScore": 87.27,
       "confidence": 95
     },
     {
       "rank": 30,
-      "package": "@babel/plugin-transform-react-constant-elements",
+      "package": "@babel/plugin-transform-react-inline-elements",
       "version": "8.1.5",
-      "trustScore": 87.25,
+      "trustScore": 87.27,
       "confidence": 95
     },
     {
       "rank": 31,
-      "package": "@babel/plugin-transform-react-inline-elements",
-      "version": "8.1.5",
+      "package": "@babel/plugin-proposal-json-strings",
+      "version": "7.18.6",
       "trustScore": 87.25,
       "confidence": 95
     },
@@ -247,21 +247,21 @@
       "rank": 35,
       "package": "@azure/logger",
       "version": "1.4.0",
-      "trustScore": 87.2,
+      "trustScore": 87.21,
       "confidence": 95
     },
     {
       "rank": 36,
       "package": "@azure/abort-controller",
       "version": "2.2.0",
-      "trustScore": 87.2,
+      "trustScore": 87.21,
       "confidence": 95
     },
     {
       "rank": 37,
       "package": "ag-grid-community",
       "version": "37.0.0",
-      "trustScore": 87.16,
+      "trustScore": 87.17,
       "confidence": 95
     },
     {
@@ -301,14 +301,14 @@
     },
     {
       "rank": 43,
-      "package": "babel-plugin-extract-import-names",
+      "package": "babel-plugin-apply-mdx-type-prop",
       "version": "2.0.0",
       "trustScore": 86.75,
       "confidence": 95
     },
     {
       "rank": 44,
-      "package": "babel-plugin-apply-mdx-type-prop",
+      "package": "babel-plugin-extract-import-names",
       "version": "2.0.0",
       "trustScore": 86.75,
       "confidence": 95
@@ -317,48 +317,48 @@
       "rank": 45,
       "package": "@docusaurus/utils-validation",
       "version": "3.10.2",
-      "trustScore": 86.74,
+      "trustScore": 86.75,
       "confidence": 95
     },
     {
       "rank": 46,
       "package": "redis",
       "version": "6.4.0",
-      "trustScore": 86.63,
+      "trustScore": 86.64,
       "confidence": 95
     },
     {
       "rank": 47,
+      "package": "@babel/template",
+      "version": "8.1.5",
+      "trustScore": 86.52,
+      "confidence": 95
+    },
+    {
+      "rank": 48,
+      "package": "@babel/helper-wrap-function",
+      "version": "8.1.5",
+      "trustScore": 86.52,
+      "confidence": 95
+    },
+    {
+      "rank": 49,
+      "package": "@babel/helper-builder-react-jsx",
+      "version": "8.1.5",
+      "trustScore": 86.52,
+      "confidence": 95
+    },
+    {
+      "rank": 50,
       "package": "apollo-client",
       "version": "2.6.10",
       "trustScore": 86.52,
       "confidence": 95
     },
     {
-      "rank": 48,
-      "package": "@babel/template",
-      "version": "8.1.5",
-      "trustScore": 86.5,
-      "confidence": 95
-    },
-    {
-      "rank": 49,
-      "package": "@babel/helper-wrap-function",
-      "version": "8.1.5",
-      "trustScore": 86.5,
-      "confidence": 95
-    },
-    {
-      "rank": 50,
+      "rank": 51,
       "package": "@babel/helper-define-map",
       "version": "7.18.6",
-      "trustScore": 86.5,
-      "confidence": 95
-    },
-    {
-      "rank": 51,
-      "package": "@babel/helper-builder-react-jsx",
-      "version": "8.1.5",
       "trustScore": 86.5,
       "confidence": 95
     },
@@ -380,69 +380,69 @@
       "rank": 54,
       "package": "@babel/code-frame",
       "version": "8.1.8",
-      "trustScore": 86.33,
+      "trustScore": 86.34,
       "confidence": 95
     },
     {
       "rank": 55,
       "package": "@playwright/test",
       "version": "1.66.1",
-      "trustScore": 86.29,
+      "trustScore": 86.31,
       "confidence": 95
     },
     {
       "rank": 56,
       "package": "@formatjs/intl",
       "version": "6.2.3",
-      "trustScore": 86.27,
+      "trustScore": 86.28,
       "confidence": 95
     },
     {
       "rank": 57,
-      "package": "@vitejs/plugin-react",
-      "version": "6.3.1",
-      "trustScore": 86.26,
+      "package": "@babel/plugin-transform-react-jsx",
+      "version": "8.1.5",
+      "trustScore": 86.27,
       "confidence": 95
     },
     {
       "rank": 58,
+      "package": "@graphql-tools/merge",
+      "version": "10.0.11",
+      "trustScore": 86.27,
+      "confidence": 95
+    },
+    {
+      "rank": 59,
+      "package": "@vitejs/plugin-react",
+      "version": "6.3.1",
+      "trustScore": 86.27,
+      "confidence": 95
+    },
+    {
+      "rank": 60,
+      "package": "@graphql-tools/load",
+      "version": "9.1.5",
+      "trustScore": 86.27,
+      "confidence": 95
+    },
+    {
+      "rank": 61,
+      "package": "@babel/node",
+      "version": "8.1.5",
+      "trustScore": 86.27,
+      "confidence": 95
+    },
+    {
+      "rank": 62,
       "package": "@babel/plugin-proposal-optional-chaining",
       "version": "7.21.0",
       "trustScore": 86.25,
       "confidence": 95
     },
     {
-      "rank": 59,
-      "package": "@babel/plugin-transform-react-jsx",
-      "version": "8.1.5",
-      "trustScore": 86.25,
-      "confidence": 95
-    },
-    {
-      "rank": 60,
+      "rank": 63,
       "package": "eslint-config-react-app",
       "version": "7.0.1",
-      "trustScore": 86.25,
-      "confidence": 95
-    },
-    {
-      "rank": 61,
-      "package": "@graphql-tools/merge",
-      "version": "10.0.11",
-      "trustScore": 86.25,
-      "confidence": 95
-    },
-    {
-      "rank": 62,
-      "package": "@babel/node",
-      "version": "8.1.5",
-      "trustScore": 86.25,
-      "confidence": 95
-    },
-    {
-      "rank": 63,
-      "package": "@graphql-tools/load",
-      "version": "9.1.5",
       "trustScore": 86.25,
       "confidence": 95
     },
@@ -457,56 +457,56 @@
       "rank": 65,
       "package": "expo-status-bar",
       "version": "58.0.6",
-      "trustScore": 86.17,
+      "trustScore": 86.18,
       "confidence": 95
     },
     {
       "rank": 66,
       "package": "@babel/preset-typescript",
       "version": "8.1.8",
-      "trustScore": 86.08,
+      "trustScore": 86.09,
       "confidence": 95
     },
     {
       "rank": 67,
       "package": "@opentelemetry/context-async-hooks",
       "version": "3.2.0",
-      "trustScore": 86.06,
+      "trustScore": 86.07,
       "confidence": 95
     },
     {
       "rank": 68,
       "package": "@opentelemetry/propagator-b3",
       "version": "3.2.0",
-      "trustScore": 86.06,
+      "trustScore": 86.07,
       "confidence": 95
     },
     {
       "rank": 69,
       "package": "@graphql-codegen/typescript-react-apollo",
       "version": "6.0.1",
-      "trustScore": 86.04,
+      "trustScore": 86.06,
       "confidence": 95
     },
     {
       "rank": 70,
-      "package": "@opentelemetry/propagator-jaeger",
-      "version": "2.12.0",
-      "trustScore": 86.04,
+      "package": "@apollo/client",
+      "version": "4.3.12",
+      "trustScore": 86.05,
       "confidence": 95
     },
     {
       "rank": 71,
-      "package": "@opentelemetry/sdk-trace-node",
+      "package": "@opentelemetry/propagator-jaeger",
       "version": "2.12.0",
-      "trustScore": 86.04,
+      "trustScore": 86.05,
       "confidence": 95
     },
     {
       "rank": 72,
-      "package": "@apollo/client",
-      "version": "4.3.12",
-      "trustScore": 86.03,
+      "package": "@opentelemetry/sdk-trace-node",
+      "version": "2.12.0",
+      "trustScore": 86.05,
       "confidence": 95
     },
     {
@@ -541,35 +541,35 @@
       "rank": 77,
       "package": "@react-three/fiber",
       "version": "9.8.2",
-      "trustScore": 85.92,
+      "trustScore": 85.94,
       "confidence": 95
     },
     {
       "rank": 78,
       "package": "workbox-core",
       "version": "7.4.1",
-      "trustScore": 85.9,
+      "trustScore": 85.92,
       "confidence": 95
     },
     {
       "rank": 79,
       "package": "@graphql-codegen/core",
       "version": "7.0.0",
-      "trustScore": 85.85,
+      "trustScore": 85.87,
       "confidence": 95
     },
     {
       "rank": 80,
       "package": "@csstools/postcss-is-pseudo-class",
       "version": "6.0.3",
-      "trustScore": 85.8,
+      "trustScore": 85.81,
       "confidence": 95
     },
     {
       "rank": 81,
       "package": "jest-matcher-utils",
       "version": "30.5.2",
-      "trustScore": 85.78,
+      "trustScore": 85.8,
       "confidence": 95
     },
     {
@@ -604,14 +604,14 @@
       "rank": 86,
       "package": "@formatjs/ecma402-abstract",
       "version": "3.2.0",
-      "trustScore": 85.55,
+      "trustScore": 85.56,
       "confidence": 95
     },
     {
       "rank": 87,
       "package": "@babel/preset-react",
       "version": "8.1.5",
-      "trustScore": 85.5,
+      "trustScore": 85.52,
       "confidence": 95
     },
     {
@@ -625,21 +625,21 @@
       "rank": 89,
       "package": "@babel/helper-simple-access",
       "version": "7.29.7",
-      "trustScore": 85.37,
+      "trustScore": 85.39,
       "confidence": 95
     },
     {
       "rank": 90,
       "package": "@graphql-codegen/schema-ast",
       "version": "7.0.0",
-      "trustScore": 85.35,
+      "trustScore": 85.37,
       "confidence": 95
     },
     {
       "rank": 91,
       "package": "@graphql-codegen/typescript-resolvers",
       "version": "7.0.1",
-      "trustScore": 85.28,
+      "trustScore": 85.29,
       "confidence": 95
     },
     {
@@ -660,63 +660,63 @@
       "rank": 94,
       "package": "inversify",
       "version": "8.3.1",
-      "trustScore": 85.22,
+      "trustScore": 85.24,
       "confidence": 95
     },
     {
       "rank": 95,
       "package": "react",
       "version": "19.3.1",
-      "trustScore": 85.17,
+      "trustScore": 85.19,
       "confidence": 95
     },
     {
       "rank": 96,
       "package": "@opentelemetry/core",
       "version": "3.2.0",
-      "trustScore": 85.06,
+      "trustScore": 85.07,
       "confidence": 95
     },
     {
       "rank": 97,
       "package": "@opentelemetry/resources",
       "version": "3.2.0",
-      "trustScore": 85.06,
+      "trustScore": 85.07,
       "confidence": 95
     },
     {
       "rank": 98,
       "package": "cssnano",
       "version": "10.2.0",
-      "trustScore": 85.04,
+      "trustScore": 85.05,
       "confidence": 95
     },
     {
       "rank": 99,
       "package": "@azure/msal-node",
       "version": "7.2.5",
-      "trustScore": 85.04,
+      "trustScore": 85.05,
       "confidence": 95
     },
     {
       "rank": 100,
       "package": "jest-worker",
       "version": "30.5.1",
-      "trustScore": 85.02,
+      "trustScore": 85.03,
       "confidence": 95
     },
     {
       "rank": 101,
       "package": "@babel/plugin-transform-react-jsx-development",
       "version": "8.1.5",
-      "trustScore": 85,
+      "trustScore": 85.02,
       "confidence": 95
     },
     {
       "rank": 102,
       "package": "@babel/plugin-transform-react-pure-annotations",
       "version": "8.1.5",
-      "trustScore": 85,
+      "trustScore": 85.02,
       "confidence": 95
     },
     {
@@ -728,15 +728,15 @@
     },
     {
       "rank": 104,
-      "package": "@chakra-ui/icon",
-      "version": "3.2.0",
+      "package": "@chakra-ui/react-utils",
+      "version": "2.0.11",
       "trustScore": 85,
       "confidence": 95
     },
     {
       "rank": 105,
-      "package": "@chakra-ui/react-utils",
-      "version": "2.0.11",
+      "package": "@chakra-ui/icon",
+      "version": "3.2.0",
       "trustScore": 85,
       "confidence": 95
     },
@@ -756,21 +756,21 @@
     },
     {
       "rank": 108,
+      "package": "@chakra-ui/control-box",
+      "version": "2.1.0",
+      "trustScore": 85,
+      "confidence": 95
+    },
+    {
+      "rank": 109,
       "package": "@chakra-ui/react-env",
       "version": "3.1.0",
       "trustScore": 85,
       "confidence": 95
     },
     {
-      "rank": 109,
-      "package": "@chakra-ui/transition",
-      "version": "2.1.0",
-      "trustScore": 85,
-      "confidence": 95
-    },
-    {
       "rank": 110,
-      "package": "@chakra-ui/control-box",
+      "package": "@chakra-ui/transition",
       "version": "2.1.0",
       "trustScore": 85,
       "confidence": 95
@@ -821,7 +821,7 @@
       "rank": 117,
       "package": "lit-element",
       "version": "4.2.2",
-      "trustScore": 84.96,
+      "trustScore": 84.98,
       "confidence": 95
     },
     {
@@ -833,93 +833,93 @@
     },
     {
       "rank": 119,
-      "package": "workbox-routing",
+      "package": "workbox-strategies",
       "version": "7.4.1",
-      "trustScore": 84.9,
+      "trustScore": 84.92,
       "confidence": 95
     },
     {
       "rank": 120,
-      "package": "workbox-strategies",
+      "package": "workbox-expiration",
       "version": "7.4.1",
-      "trustScore": 84.9,
+      "trustScore": 84.92,
       "confidence": 95
     },
     {
       "rank": 121,
-      "package": "workbox-expiration",
+      "package": "workbox-range-requests",
       "version": "7.4.1",
-      "trustScore": 84.9,
+      "trustScore": 84.92,
       "confidence": 95
     },
     {
       "rank": 122,
       "package": "workbox-broadcast-update",
       "version": "7.4.1",
-      "trustScore": 84.9,
+      "trustScore": 84.92,
       "confidence": 95
     },
     {
       "rank": 123,
-      "package": "workbox-range-requests",
+      "package": "workbox-routing",
       "version": "7.4.1",
-      "trustScore": 84.9,
+      "trustScore": 84.92,
       "confidence": 95
     },
     {
       "rank": 124,
       "package": "workbox-streams",
       "version": "7.4.1",
-      "trustScore": 84.9,
+      "trustScore": 84.92,
       "confidence": 95
     },
     {
       "rank": 125,
       "package": "workbox-cacheable-response",
       "version": "7.4.1",
-      "trustScore": 84.9,
+      "trustScore": 84.92,
       "confidence": 95
     },
     {
       "rank": 126,
       "package": "expo-application",
       "version": "58.1.2",
-      "trustScore": 84.9,
+      "trustScore": 84.91,
       "confidence": 95
     },
     {
       "rank": 127,
       "package": "@graphql-codegen/typescript",
       "version": "7.0.2",
-      "trustScore": 84.83,
+      "trustScore": 84.84,
       "confidence": 95
     },
     {
       "rank": 128,
       "package": "@graphql-codegen/typescript-operations",
       "version": "7.0.5",
-      "trustScore": 84.83,
+      "trustScore": 84.84,
       "confidence": 95
     },
     {
       "rank": 129,
+      "package": "@xstate/react",
+      "version": "6.1.0",
+      "trustScore": 84.84,
+      "confidence": 95
+    },
+    {
+      "rank": 130,
       "package": "webpack-chain",
       "version": "6.5.1",
       "trustScore": 84.83,
       "confidence": 95
     },
     {
-      "rank": 130,
-      "package": "@xstate/react",
-      "version": "6.1.0",
-      "trustScore": 84.82,
-      "confidence": 95
-    },
-    {
       "rank": 131,
       "package": "@slack/types",
       "version": "3.6.0",
-      "trustScore": 84.79,
+      "trustScore": 84.81,
       "confidence": 95
     },
     {
@@ -982,14 +982,14 @@
       "rank": 140,
       "package": "tailwindcss",
       "version": "4.3.5",
-      "trustScore": 84.36,
+      "trustScore": 84.37,
       "confidence": 95
     },
     {
       "rank": 141,
       "package": "@babel/helper-annotate-as-pure",
       "version": "8.1.5",
-      "trustScore": 84.25,
+      "trustScore": 84.27,
       "confidence": 95
     },
     {
@@ -1024,62 +1024,62 @@
       "rank": 146,
       "package": "@formatjs/intl-localematcher",
       "version": "0.10.4",
-      "trustScore": 84.22,
+      "trustScore": 84.24,
       "confidence": 95
     },
     {
       "rank": 147,
       "package": "tslib",
       "version": "2.9.1",
-      "trustScore": 84.2,
+      "trustScore": 84.22,
       "confidence": 95
     },
     {
       "rank": 148,
       "package": "@napi-rs/triples",
       "version": "2.3.0",
-      "trustScore": 84.19,
+      "trustScore": 84.2,
       "confidence": 95
     },
     {
       "rank": 149,
       "package": "@babel/types",
       "version": "8.1.8",
-      "trustScore": 84.08,
+      "trustScore": 84.09,
       "confidence": 95
     },
     {
       "rank": 150,
       "package": "swr",
       "version": "2.5.1",
-      "trustScore": 84.04,
+      "trustScore": 84.05,
       "confidence": 95
     },
     {
       "rank": 151,
       "package": "@opentelemetry/sdk-trace-base",
       "version": "2.12.0",
-      "trustScore": 84.04,
+      "trustScore": 84.05,
       "confidence": 95
     },
     {
       "rank": 152,
-      "package": "sass",
-      "version": "2.2.0",
-      "trustScore": 84.03,
-      "confidence": 95
-    },
-    {
-      "rank": 153,
       "package": "react-error-overlay",
       "version": "6.1.0",
       "trustScore": 84,
       "confidence": 95
     },
     {
-      "rank": 154,
+      "rank": 153,
       "package": "@emotion/css",
       "version": "11.13.5",
+      "trustScore": 84,
+      "confidence": 95
+    },
+    {
+      "rank": 154,
+      "package": "sass",
+      "version": "2.3.0",
       "trustScore": 84,
       "confidence": 95
     },
@@ -1092,15 +1092,15 @@
     },
     {
       "rank": 156,
-      "package": "@chakra-ui/provider",
-      "version": "2.4.2",
+      "package": "@chakra-ui/descendant",
+      "version": "3.1.0",
       "trustScore": 84,
       "confidence": 95
     },
     {
       "rank": 157,
-      "package": "@chakra-ui/descendant",
-      "version": "3.1.0",
+      "package": "@chakra-ui/provider",
+      "version": "2.4.2",
       "trustScore": 84,
       "confidence": 95
     },
@@ -1120,15 +1120,15 @@
     },
     {
       "rank": 160,
-      "package": "@chakra-ui/avatar",
-      "version": "2.3.0",
+      "package": "@chakra-ui/pin-input",
+      "version": "2.1.0",
       "trustScore": 84,
       "confidence": 95
     },
     {
       "rank": 161,
-      "package": "@chakra-ui/pin-input",
-      "version": "2.1.0",
+      "package": "@chakra-ui/avatar",
+      "version": "2.3.0",
       "trustScore": 84,
       "confidence": 95
     },
@@ -1141,22 +1141,22 @@
     },
     {
       "rank": 163,
-      "package": "@chakra-ui/portal",
-      "version": "2.1.0",
-      "trustScore": 84,
-      "confidence": 95
-    },
-    {
-      "rank": 164,
       "package": "@chakra-ui/stat",
       "version": "2.1.1",
       "trustScore": 84,
       "confidence": 95
     },
     {
-      "rank": 165,
+      "rank": 164,
       "package": "@chakra-ui/breadcrumb",
       "version": "2.2.0",
+      "trustScore": 84,
+      "confidence": 95
+    },
+    {
+      "rank": 165,
+      "package": "@chakra-ui/portal",
+      "version": "2.1.0",
       "trustScore": 84,
       "confidence": 95
     },
@@ -1169,58 +1169,58 @@
     },
     {
       "rank": 167,
+      "package": "eslint-import-resolver-typescript",
+      "version": "4.4.6",
+      "trustScore": 84,
+      "confidence": 95
+    },
+    {
+      "rank": 168,
       "package": "@azure/core-http",
       "version": "3.0.5",
       "trustScore": 84,
       "confidence": 95
     },
     {
-      "rank": 168,
+      "rank": 169,
       "package": "@opentelemetry/sdk-metrics-base",
       "version": "0.31.0",
       "trustScore": 84,
       "confidence": 95
     },
     {
-      "rank": 169,
-      "package": "eslint-import-resolver-typescript",
-      "version": "4.4.6",
-      "trustScore": 83.98,
-      "confidence": 95
-    },
-    {
       "rank": 170,
       "package": "protobufjs",
       "version": "8.8.1",
-      "trustScore": 83.96,
+      "trustScore": 83.98,
       "confidence": 95
     },
     {
       "rank": 171,
       "package": "@lit/reactive-element",
       "version": "2.1.2",
-      "trustScore": 83.96,
+      "trustScore": 83.98,
       "confidence": 95
     },
     {
       "rank": 172,
       "package": "workbox-webpack-plugin",
       "version": "7.4.1",
-      "trustScore": 83.9,
+      "trustScore": 83.92,
       "confidence": 95
     },
     {
       "rank": 173,
       "package": "@babel/plugin-transform-typescript",
       "version": "8.1.8",
-      "trustScore": 83.83,
+      "trustScore": 83.84,
       "confidence": 95
     },
     {
       "rank": 174,
       "package": "@babel/parser",
       "version": "8.1.9",
-      "trustScore": 83.78,
+      "trustScore": 83.8,
       "confidence": 95
     },
     {
@@ -1255,56 +1255,56 @@
       "rank": 179,
       "package": "@react-navigation/routers",
       "version": "7.6.6",
-      "trustScore": 83.74,
+      "trustScore": 83.75,
       "confidence": 95
     },
     {
       "rank": 180,
       "package": "@docusaurus/utils",
       "version": "3.10.2",
-      "trustScore": 83.74,
+      "trustScore": 83.75,
       "confidence": 95
     },
     {
       "rank": 181,
       "package": "@radix-ui/react-context",
       "version": "1.3.2",
-      "trustScore": 83.68,
+      "trustScore": 83.7,
       "confidence": 95
     },
     {
       "rank": 182,
       "package": "@azure/core-lro",
       "version": "3.4.2",
-      "trustScore": 83.6,
+      "trustScore": 83.61,
       "confidence": 95
     },
     {
       "rank": 183,
       "package": "@radix-ui/react-primitive",
       "version": "2.2.4",
-      "trustScore": 83.54,
+      "trustScore": 83.56,
       "confidence": 95
     },
     {
       "rank": 184,
       "package": "@radix-ui/react-slot",
       "version": "1.5.4",
-      "trustScore": 83.54,
+      "trustScore": 83.56,
       "confidence": 95
     },
     {
       "rank": 185,
       "package": "@jest/core",
       "version": "30.5.2",
-      "trustScore": 83.53,
+      "trustScore": 83.55,
       "confidence": 95
     },
     {
       "rank": 186,
       "package": "react-chartjs-2",
       "version": "6.0.2",
-      "trustScore": 83.52,
+      "trustScore": 83.53,
       "confidence": 95
     },
     {
@@ -1353,7 +1353,7 @@
       "rank": 193,
       "package": "postcss-convert-values",
       "version": "9.1.0",
-      "trustScore": 83.45,
+      "trustScore": 83.46,
       "confidence": 95
     },
     {
@@ -1381,7 +1381,7 @@
       "rank": 197,
       "package": "react-intl",
       "version": "13.0.0",
-      "trustScore": 83.27,
+      "trustScore": 83.28,
       "confidence": 95
     },
     {
@@ -1414,71 +1414,71 @@
     },
     {
       "rank": 202,
-      "package": "@aws-sdk/middleware-stack",
-      "version": "3.374.0",
-      "trustScore": 83.25,
-      "confidence": 95
-    },
-    {
-      "rank": 203,
       "package": "@aws-sdk/abort-controller",
       "version": "3.374.0",
       "trustScore": 83.25,
       "confidence": 95
     },
     {
-      "rank": 204,
-      "package": "@aws-sdk/is-array-buffer",
+      "rank": 203,
+      "package": "@aws-sdk/middleware-stack",
       "version": "3.374.0",
       "trustScore": 83.25,
       "confidence": 95
     },
     {
-      "rank": 205,
+      "rank": 204,
       "package": "@aws-sdk/hash-node",
       "version": "3.374.0",
       "trustScore": 83.25,
       "confidence": 95
     },
     {
-      "rank": 206,
+      "rank": 205,
       "package": "@aws-sdk/fetch-http-handler",
       "version": "3.374.0",
       "trustScore": 83.25,
       "confidence": 95
     },
     {
-      "rank": 207,
-      "package": "@aws-sdk/node-http-handler",
-      "version": "3.374.0",
-      "trustScore": 83.25,
-      "confidence": 95
-    },
-    {
-      "rank": 208,
+      "rank": 206,
       "package": "@aws-sdk/util-base64-browser",
       "version": "3.209.0",
       "trustScore": 83.25,
       "confidence": 95
     },
     {
-      "rank": 209,
-      "package": "@aws-sdk/util-base64-node",
-      "version": "3.209.0",
+      "rank": 207,
+      "package": "@aws-sdk/is-array-buffer",
+      "version": "3.374.0",
       "trustScore": 83.25,
       "confidence": 95
     },
     {
-      "rank": 210,
+      "rank": 208,
+      "package": "@aws-sdk/node-http-handler",
+      "version": "3.374.0",
+      "trustScore": 83.25,
+      "confidence": 95
+    },
+    {
+      "rank": 209,
       "package": "@aws-sdk/util-utf8-node",
       "version": "3.259.0",
       "trustScore": 83.25,
       "confidence": 95
     },
     {
-      "rank": 211,
+      "rank": 210,
       "package": "@aws-sdk/util-body-length-browser",
       "version": "3.374.0",
+      "trustScore": 83.25,
+      "confidence": 95
+    },
+    {
+      "rank": 211,
+      "package": "@aws-sdk/util-base64-node",
+      "version": "3.209.0",
       "trustScore": 83.25,
       "confidence": 95
     },
@@ -1528,90 +1528,90 @@
       "rank": 218,
       "package": "react-native-reanimated",
       "version": "4.8.1",
-      "trustScore": 83.23,
+      "trustScore": 83.24,
       "confidence": 95
     },
     {
       "rank": 219,
       "package": "webpack-cli",
       "version": "7.3.3",
-      "trustScore": 83.18,
+      "trustScore": 83.19,
       "confidence": 95
     },
     {
       "rank": 220,
       "package": "eventemitter3",
       "version": "5.0.4",
-      "trustScore": 83.1,
+      "trustScore": 83.11,
       "confidence": 95
     },
     {
       "rank": 221,
-      "package": "@babel/traverse",
-      "version": "8.1.8",
-      "trustScore": 83.08,
+      "package": "@octokit/graphql",
+      "version": "9.0.6",
+      "trustScore": 83.1,
       "confidence": 95
     },
     {
       "rank": 222,
-      "package": "@octokit/graphql",
-      "version": "9.0.6",
-      "trustScore": 83.08,
+      "package": "@babel/traverse",
+      "version": "8.1.8",
+      "trustScore": 83.09,
       "confidence": 95
     },
     {
       "rank": 223,
       "package": "fastify",
       "version": "5.12.10",
-      "trustScore": 83.07,
+      "trustScore": 83.09,
       "confidence": 95
     },
     {
       "rank": 224,
       "package": "cors",
       "version": "2.8.6",
-      "trustScore": 83.06,
+      "trustScore": 83.07,
       "confidence": 95
     },
     {
       "rank": 225,
       "package": "nanoid",
       "version": "6.0.2",
-      "trustScore": 83.04,
+      "trustScore": 83.06,
       "confidence": 95
     },
     {
       "rank": 226,
       "package": "typescript",
       "version": "7.1.2",
-      "trustScore": 83.04,
+      "trustScore": 83.06,
       "confidence": 95
     },
     {
       "rank": 227,
       "package": "lit",
       "version": "3.3.3",
-      "trustScore": 83.03,
+      "trustScore": 83.04,
       "confidence": 95
     },
     {
       "rank": 228,
       "package": "cron",
       "version": "5.0.1",
-      "trustScore": 83.02,
+      "trustScore": 83.03,
       "confidence": 95
     },
     {
       "rank": 229,
-      "package": "lodash.merge",
-      "version": "4.6.2",
-      "trustScore": 83.01,
+      "package": "cssdb",
+      "version": "8.12.1",
+      "trustScore": 83.03,
       "confidence": 95
     },
     {
       "rank": 230,
-      "package": "cssdb",
-      "version": "8.12.1",
+      "package": "lodash.merge",
+      "version": "4.6.2",
       "trustScore": 83.01,
       "confidence": 95
     },
@@ -1645,36 +1645,36 @@
     },
     {
       "rank": 235,
-      "package": "@chakra-ui/layout",
+      "package": "@chakra-ui/accordion",
       "version": "2.3.1",
       "trustScore": 83,
       "confidence": 95
     },
     {
       "rank": 236,
-      "package": "@chakra-ui/checkbox",
-      "version": "2.3.2",
+      "package": "@chakra-ui/layout",
+      "version": "2.3.1",
       "trustScore": 83,
       "confidence": 95
     },
     {
       "rank": 237,
-      "package": "@chakra-ui/tooltip",
+      "package": "@chakra-ui/modal",
       "version": "2.3.1",
       "trustScore": 83,
       "confidence": 95
     },
     {
       "rank": 238,
-      "package": "@chakra-ui/editable",
-      "version": "3.1.0",
+      "package": "@chakra-ui/checkbox",
+      "version": "2.3.2",
       "trustScore": 83,
       "confidence": 95
     },
     {
       "rank": 239,
-      "package": "@chakra-ui/button",
-      "version": "2.1.0",
+      "package": "@chakra-ui/tooltip",
+      "version": "2.3.1",
       "trustScore": 83,
       "confidence": 95
     },
@@ -1687,22 +1687,22 @@
     },
     {
       "rank": 241,
-      "package": "@chakra-ui/accordion",
-      "version": "2.3.1",
+      "package": "@chakra-ui/button",
+      "version": "2.1.0",
       "trustScore": 83,
       "confidence": 95
     },
     {
       "rank": 242,
-      "package": "@chakra-ui/modal",
-      "version": "2.3.1",
+      "package": "@chakra-ui/slider",
+      "version": "2.1.0",
       "trustScore": 83,
       "confidence": 95
     },
     {
       "rank": 243,
-      "package": "@chakra-ui/slider",
-      "version": "2.1.0",
+      "package": "@chakra-ui/editable",
+      "version": "3.1.0",
       "trustScore": 83,
       "confidence": 95
     },
@@ -1731,28 +1731,28 @@
       "rank": 247,
       "package": "fabric",
       "version": "7.4.0",
-      "trustScore": 82.96,
+      "trustScore": 82.98,
       "confidence": 95
     },
     {
       "rank": 248,
       "package": "zod",
       "version": "4.6.7",
-      "trustScore": 82.95,
+      "trustScore": 82.97,
       "confidence": 95
     },
     {
       "rank": 249,
       "package": "html-webpack-plugin",
       "version": "5.6.8",
-      "trustScore": 82.79,
+      "trustScore": 82.8,
       "confidence": 95
     },
     {
       "rank": 250,
       "package": "webpack-sources",
       "version": "3.8.1",
-      "trustScore": 82.77,
+      "trustScore": 82.78,
       "confidence": 95
     },
     {
@@ -1773,28 +1773,28 @@
       "rank": 253,
       "package": "serialize-javascript",
       "version": "7.1.5",
-      "trustScore": 82.73,
+      "trustScore": 82.74,
       "confidence": 95
     },
     {
       "rank": 254,
       "package": "@wdio/types",
       "version": "10.2.0",
-      "trustScore": 82.62,
+      "trustScore": 82.63,
       "confidence": 95
     },
     {
       "rank": 255,
       "package": "pidusage",
       "version": "4.1.1",
-      "trustScore": 82.59,
+      "trustScore": 82.61,
       "confidence": 95
     },
     {
       "rank": 256,
       "package": "node-addon-api",
       "version": "8.9.2",
-      "trustScore": 82.53,
+      "trustScore": 82.55,
       "confidence": 95
     },
     {
@@ -1834,23 +1834,23 @@
     },
     {
       "rank": 262,
+      "package": "@docusaurus/core",
+      "version": "3.10.2",
+      "trustScore": 82.5,
+      "confidence": 95
+    },
+    {
+      "rank": 263,
       "package": "pg-types",
       "version": "4.1.0",
       "trustScore": 82.5,
       "confidence": 95
     },
     {
-      "rank": 263,
-      "package": "@docusaurus/core",
-      "version": "3.10.2",
-      "trustScore": 82.49,
-      "confidence": 95
-    },
-    {
       "rank": 264,
       "package": "undici",
       "version": "8.14.1",
-      "trustScore": 82.48,
+      "trustScore": 82.49,
       "confidence": 95
     },
     {
@@ -1864,42 +1864,42 @@
       "rank": 266,
       "package": "svgo",
       "version": "4.1.0",
-      "trustScore": 82.38,
+      "trustScore": 82.39,
       "confidence": 95
     },
     {
       "rank": 267,
       "package": "react-devtools-core",
       "version": "8.0.1",
-      "trustScore": 82.34,
+      "trustScore": 82.35,
       "confidence": 95
     },
     {
       "rank": 268,
       "package": "react-devtools",
       "version": "8.0.1",
-      "trustScore": 82.34,
+      "trustScore": 82.35,
       "confidence": 95
     },
     {
       "rank": 269,
       "package": "css-loader",
       "version": "7.1.5",
-      "trustScore": 82.32,
+      "trustScore": 82.34,
       "confidence": 95
     },
     {
       "rank": 270,
-      "package": "acorn-node",
-      "version": "2.0.1",
+      "package": "mobx-react",
+      "version": "10.0.4",
       "trustScore": 82.28,
       "confidence": 95
     },
     {
       "rank": 271,
-      "package": "mobx-react",
-      "version": "10.0.4",
-      "trustScore": 82.27,
+      "package": "acorn-node",
+      "version": "2.0.1",
+      "trustScore": 82.28,
       "confidence": 95
     },
     {
@@ -1941,7 +1941,7 @@
       "rank": 277,
       "package": "config",
       "version": "5.0.1",
-      "trustScore": 82.2,
+      "trustScore": 82.22,
       "confidence": 95
     },
     {
@@ -1955,7 +1955,7 @@
       "rank": 279,
       "package": "mobx-react-lite",
       "version": "5.1.4",
-      "trustScore": 82.15,
+      "trustScore": 82.17,
       "confidence": 95
     },
     {
@@ -2023,21 +2023,21 @@
     },
     {
       "rank": 289,
+      "package": "lodash.reject",
+      "version": "4.6.0",
+      "trustScore": 82.14,
+      "confidence": 95
+    },
+    {
+      "rank": 290,
       "package": "lodash.has",
       "version": "4.5.2",
       "trustScore": 82.14,
       "confidence": 95
     },
     {
-      "rank": 290,
-      "package": "lodash.groupby",
-      "version": "4.6.0",
-      "trustScore": 82.14,
-      "confidence": 95
-    },
-    {
       "rank": 291,
-      "package": "lodash.reject",
+      "package": "lodash.groupby",
       "version": "4.6.0",
       "trustScore": 82.14,
       "confidence": 95
@@ -2060,28 +2060,28 @@
       "rank": 294,
       "package": "jasmine-core",
       "version": "7.1.0",
-      "trustScore": 82.11,
+      "trustScore": 82.13,
       "confidence": 95
     },
     {
       "rank": 295,
-      "package": "@babel/plugin-transform-regenerator",
-      "version": "8.1.8",
-      "trustScore": 82.08,
+      "package": "@uppy/react",
+      "version": "6.2.0",
+      "trustScore": 82.1,
       "confidence": 95
     },
     {
       "rank": 296,
-      "package": "@uppy/react",
-      "version": "6.2.0",
-      "trustScore": 82.08,
+      "package": "@babel/plugin-transform-regenerator",
+      "version": "8.1.8",
+      "trustScore": 82.09,
       "confidence": 95
     },
     {
       "rank": 297,
       "package": "caniuse-lite",
       "version": "1.0.30001835",
-      "trustScore": 82.05,
+      "trustScore": 82.07,
       "confidence": 95
     },
     {
@@ -2121,65 +2121,65 @@
     },
     {
       "rank": 303,
+      "package": "type-is",
+      "version": "3.0.0",
+      "trustScore": 82,
+      "confidence": 95
+    },
+    {
+      "rank": 304,
       "package": "decompress-response",
       "version": "10.0.0",
       "trustScore": 82,
       "confidence": 95
     },
     {
-      "rank": 304,
+      "rank": 305,
       "package": "ts-invariant",
       "version": "0.10.3",
       "trustScore": 82,
       "confidence": 95
     },
     {
-      "rank": 305,
+      "rank": 306,
       "package": "react-player",
       "version": "3.4.0",
       "trustScore": 82,
       "confidence": 95
     },
     {
-      "rank": 306,
-      "package": "type-is",
-      "version": "3.0.0",
-      "trustScore": 81.99,
-      "confidence": 95
-    },
-    {
       "rank": 307,
       "package": "raw-body",
       "version": "4.0.0",
-      "trustScore": 81.97,
+      "trustScore": 81.98,
       "confidence": 95
     },
     {
       "rank": 308,
       "package": "@babel/plugin-transform-react-jsx-self",
       "version": "7.29.7",
-      "trustScore": 81.87,
+      "trustScore": 81.89,
       "confidence": 95
     },
     {
       "rank": 309,
       "package": "@babel/plugin-transform-react-jsx-source",
       "version": "7.29.7",
-      "trustScore": 81.87,
+      "trustScore": 81.89,
       "confidence": 95
     },
     {
       "rank": 310,
       "package": "@graphql-codegen/cli",
       "version": "8.0.0",
-      "trustScore": 81.85,
+      "trustScore": 81.87,
       "confidence": 95
     },
     {
       "rank": 311,
       "package": "css-minimizer-webpack-plugin",
       "version": "8.0.0",
-      "trustScore": 81.77,
+      "trustScore": 81.78,
       "confidence": 95
     },
     {
@@ -2221,117 +2221,117 @@
       "rank": 317,
       "package": "@discoveryjs/json-ext",
       "version": "1.1.0",
-      "trustScore": 81.67,
+      "trustScore": 81.68,
       "confidence": 95
     },
     {
       "rank": 318,
+      "package": "workbox-recipes",
+      "version": "7.4.1",
+      "trustScore": 81.67,
+      "confidence": 95
+    },
+    {
+      "rank": 319,
       "package": "@material-ui/unstyled",
       "version": "5.0.0-alpha.15",
       "trustScore": 81.66,
       "confidence": 95
     },
     {
-      "rank": 319,
-      "package": "workbox-recipes",
-      "version": "7.4.1",
-      "trustScore": 81.65,
+      "rank": 320,
+      "package": "@wdio/config",
+      "version": "10.2.0",
+      "trustScore": 81.63,
       "confidence": 95
     },
     {
-      "rank": 320,
+      "rank": 321,
       "package": "@material-ui/styled-engine",
       "version": "5.0.0-alpha.11",
       "trustScore": 81.63,
       "confidence": 95
     },
     {
-      "rank": 321,
-      "package": "@wdio/config",
-      "version": "10.2.0",
-      "trustScore": 81.62,
-      "confidence": 95
-    },
-    {
       "rank": 322,
       "package": "color-name",
       "version": "2.1.1",
-      "trustScore": 81.58,
+      "trustScore": 81.59,
       "confidence": 95
     },
     {
       "rank": 323,
       "package": "vega-typings",
       "version": "2.3.2",
-      "trustScore": 81.57,
+      "trustScore": 81.58,
       "confidence": 95
     },
     {
       "rank": 324,
-      "package": "classnames",
-      "version": "2.5.1",
-      "trustScore": 81.5,
-      "confidence": 95
-    },
-    {
-      "rank": 325,
       "package": "esbuild-linux-64",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
     },
     {
-      "rank": 326,
-      "package": "esbuild-windows-64",
-      "version": "0.15.18",
+      "rank": 325,
+      "package": "classnames",
+      "version": "2.5.1",
       "trustScore": 81.5,
       "confidence": 95
     },
     {
-      "rank": 327,
+      "rank": 326,
       "package": "esbuild-darwin-arm64",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
     },
     {
+      "rank": 327,
+      "package": "esbuild-windows-64",
+      "version": "0.15.18",
+      "trustScore": 81.5,
+      "confidence": 95
+    },
+    {
       "rank": 328,
-      "package": "esbuild-linux-arm64",
-      "version": "0.15.18",
-      "trustScore": 81.5,
-      "confidence": 95
-    },
-    {
-      "rank": 329,
-      "package": "esbuild-sunos-64",
-      "version": "0.15.18",
-      "trustScore": 81.5,
-      "confidence": 95
-    },
-    {
-      "rank": 330,
       "package": "esbuild-windows-arm64",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
     },
     {
-      "rank": 331,
+      "rank": 329,
       "package": "esbuild-openbsd-64",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
     },
     {
+      "rank": 330,
+      "package": "esbuild-linux-arm64",
+      "version": "0.15.18",
+      "trustScore": 81.5,
+      "confidence": 95
+    },
+    {
+      "rank": 331,
+      "package": "esbuild-windows-32",
+      "version": "0.15.18",
+      "trustScore": 81.5,
+      "confidence": 95
+    },
+    {
       "rank": 332,
-      "package": "esbuild-darwin-64",
+      "package": "esbuild-linux-arm",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
     },
     {
       "rank": 333,
-      "package": "esbuild-android-arm64",
+      "package": "esbuild-darwin-64",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
@@ -2345,7 +2345,7 @@
     },
     {
       "rank": 335,
-      "package": "esbuild-windows-32",
+      "package": "esbuild-sunos-64",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
@@ -2359,7 +2359,7 @@
     },
     {
       "rank": 337,
-      "package": "esbuild-linux-arm",
+      "package": "esbuild-android-arm64",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
@@ -2380,14 +2380,14 @@
     },
     {
       "rank": 340,
-      "package": "esbuild-linux-32",
+      "package": "esbuild-freebsd-arm64",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
     },
     {
       "rank": 341,
-      "package": "esbuild-freebsd-arm64",
+      "package": "esbuild-linux-32",
       "version": "0.15.18",
       "trustScore": 81.5,
       "confidence": 95
@@ -2473,76 +2473,76 @@
       "rank": 353,
       "package": "bl",
       "version": "7.0.21",
-      "trustScore": 81.37,
+      "trustScore": 81.39,
       "confidence": 95
     },
     {
       "rank": 354,
       "package": "styled-components",
       "version": "6.7.0",
-      "trustScore": 81.36,
+      "trustScore": 81.38,
       "confidence": 95
     },
     {
       "rank": 355,
       "package": "react-router",
       "version": "8.5.5",
-      "trustScore": 81.31,
+      "trustScore": 81.33,
       "confidence": 95
     },
     {
       "rank": 356,
-      "package": "@react-navigation/native",
-      "version": "7.5.4",
-      "trustScore": 81.31,
+      "package": "@radix-ui/react-id",
+      "version": "1.1.7",
+      "trustScore": 81.32,
       "confidence": 95
     },
     {
       "rank": 357,
-      "package": "@react-navigation/stack",
-      "version": "7.12.4",
-      "trustScore": 81.31,
-      "confidence": 95
-    },
-    {
-      "rank": 358,
-      "package": "@react-navigation/native-stack",
-      "version": "7.21.3",
-      "trustScore": 81.31,
-      "confidence": 95
-    },
-    {
-      "rank": 359,
-      "package": "@radix-ui/react-id",
-      "version": "1.1.7",
-      "trustScore": 81.31,
-      "confidence": 95
-    },
-    {
-      "rank": 360,
       "package": "react-helmet",
       "version": "6.1.0",
       "trustScore": 81.29,
       "confidence": 95
     },
     {
-      "rank": 361,
+      "rank": 358,
+      "package": "recharts",
+      "version": "3.11.3",
+      "trustScore": 81.28,
+      "confidence": 95
+    },
+    {
+      "rank": 359,
       "package": "immutability-helper",
       "version": "3.1.1",
       "trustScore": 81.28,
       "confidence": 95
     },
     {
+      "rank": 360,
+      "package": "web3-eth-personal",
+      "version": "4.1.0",
+      "trustScore": 81.25,
+      "confidence": 95
+    },
+    {
+      "rank": 361,
+      "package": "@react-navigation/native",
+      "version": "7.5.5",
+      "trustScore": 81.25,
+      "confidence": 95
+    },
+    {
       "rank": 362,
-      "package": "recharts",
-      "version": "3.11.3",
-      "trustScore": 81.27,
+      "package": "@react-navigation/stack",
+      "version": "7.13.0",
+      "trustScore": 81.25,
       "confidence": 95
     },
     {
       "rank": 363,
-      "package": "web3-eth-personal",
-      "version": "4.1.0",
+      "package": "@react-navigation/native-stack",
+      "version": "7.22.0",
       "trustScore": 81.25,
       "confidence": 95
     },
@@ -2550,14 +2550,14 @@
       "rank": 364,
       "package": "socket.io",
       "version": "4.8.4",
-      "trustScore": 81.19,
+      "trustScore": 81.2,
       "confidence": 95
     },
     {
       "rank": 365,
       "package": "@prisma/client",
       "version": "7.10.1",
-      "trustScore": 81.15,
+      "trustScore": 81.17,
       "confidence": 95
     },
     {
@@ -2625,37 +2625,37 @@
     },
     {
       "rank": 375,
-      "package": "inquirer",
-      "version": "16.0.1",
-      "trustScore": 81.05,
+      "package": "minipass-fetch",
+      "version": "6.0.1",
+      "trustScore": 81.07,
       "confidence": 95
     },
     {
       "rank": 376,
-      "package": "minipass-fetch",
-      "version": "6.0.1",
-      "trustScore": 81.05,
+      "package": "react-tooltip",
+      "version": "6.0.14",
+      "trustScore": 81.06,
       "confidence": 95
     },
     {
       "rank": 377,
-      "package": "react-tooltip",
-      "version": "6.0.14",
+      "package": "@vue/reactivity",
+      "version": "3.5.48",
       "trustScore": 81.05,
       "confidence": 95
     },
     {
       "rank": 378,
-      "package": "@vue/reactivity",
-      "version": "3.5.48",
+      "package": "proxyquire",
+      "version": "2.1.3",
       "trustScore": 81.04,
       "confidence": 95
     },
     {
       "rank": 379,
-      "package": "proxyquire",
-      "version": "2.1.3",
-      "trustScore": 81.04,
+      "package": "inquirer",
+      "version": "16.0.2",
+      "trustScore": 81.01,
       "confidence": 95
     },
     {
@@ -2711,49 +2711,49 @@
       "rank": 387,
       "package": "combined-stream",
       "version": "1.0.8",
-      "trustScore": 80.97,
+      "trustScore": 80.96,
       "confidence": 95
     },
     {
       "rank": 388,
       "package": "gcp-metadata",
       "version": "9.3.0",
-      "trustScore": 80.93,
+      "trustScore": 80.94,
       "confidence": 95
     },
     {
       "rank": 389,
       "package": "workbox-build",
       "version": "7.4.1",
-      "trustScore": 80.9,
+      "trustScore": 80.92,
       "confidence": 95
     },
     {
       "rank": 390,
       "package": "wait-on",
       "version": "9.5.1",
-      "trustScore": 80.88,
+      "trustScore": 80.89,
       "confidence": 95
     },
     {
       "rank": 391,
       "package": "ioredis",
       "version": "6.2.0",
-      "trustScore": 80.84,
+      "trustScore": 80.85,
       "confidence": 95
     },
     {
       "rank": 392,
       "package": "@floating-ui/react-dom",
       "version": "2.1.10",
-      "trustScore": 80.79,
+      "trustScore": 80.8,
       "confidence": 95
     },
     {
       "rank": 393,
       "package": "react-redux",
       "version": "9.3.2",
-      "trustScore": 80.77,
+      "trustScore": 80.78,
       "confidence": 95
     },
     {
@@ -2795,49 +2795,49 @@
       "rank": 399,
       "package": "@rollup/pluginutils",
       "version": "5.6.1",
-      "trustScore": 80.64,
+      "trustScore": 80.66,
       "confidence": 95
     },
     {
       "rank": 400,
       "package": "@wdio/logger",
       "version": "10.2.0",
-      "trustScore": 80.62,
+      "trustScore": 80.63,
       "confidence": 95
     },
     {
       "rank": 401,
       "package": "@wdio/utils",
       "version": "10.2.0",
-      "trustScore": 80.62,
+      "trustScore": 80.63,
       "confidence": 95
     },
     {
       "rank": 402,
-      "package": "@wdio/repl",
+      "package": "webdriver",
       "version": "10.2.0",
-      "trustScore": 80.62,
+      "trustScore": 80.63,
       "confidence": 95
     },
     {
       "rank": 403,
-      "package": "webdriver",
+      "package": "@wdio/repl",
       "version": "10.2.0",
-      "trustScore": 80.62,
+      "trustScore": 80.63,
       "confidence": 95
     },
     {
       "rank": 404,
       "package": "terser-webpack-plugin",
       "version": "5.6.1",
-      "trustScore": 80.59,
+      "trustScore": 80.61,
       "confidence": 95
     },
     {
       "rank": 405,
       "package": "turbo",
       "version": "2.11.17",
-      "trustScore": 80.55,
+      "trustScore": 80.57,
       "confidence": 95
     },
     {
@@ -2857,7 +2857,7 @@
     {
       "rank": 408,
       "package": "@vercel/node",
-      "version": "42.0.2",
+      "version": "43.0.0",
       "trustScore": 80.5,
       "confidence": 95
     },
@@ -2893,28 +2893,28 @@
       "rank": 413,
       "package": "@typescript/vfs",
       "version": "1.6.6",
-      "trustScore": 80.39,
+      "trustScore": 80.4,
       "confidence": 95
     },
     {
       "rank": 414,
       "package": "@react-aria/ssr",
       "version": "3.10.1",
-      "trustScore": 80.33,
+      "trustScore": 80.34,
       "confidence": 95
     },
     {
       "rank": 415,
       "package": "@octokit/request",
       "version": "10.0.19",
-      "trustScore": 80.29,
+      "trustScore": 80.31,
       "confidence": 95
     },
     {
       "rank": 416,
       "package": "@material-ui/types",
       "version": "5.1.0",
-      "trustScore": 80.27,
+      "trustScore": 80.26,
       "confidence": 95
     },
     {
@@ -2947,43 +2947,43 @@
     },
     {
       "rank": 421,
-      "package": "bson",
-      "version": "7.4.0",
-      "trustScore": 80.06,
+      "package": "@protobufjs/utf8",
+      "version": "1.1.2",
+      "trustScore": 80.07,
       "confidence": 95
     },
     {
       "rank": 422,
-      "package": "@protobufjs/utf8",
-      "version": "1.1.2",
-      "trustScore": 80.05,
-      "confidence": 95
-    },
-    {
-      "rank": 423,
       "package": "@material-ui/core",
       "version": "4.12.4",
       "trustScore": 80,
       "confidence": 95
     },
     {
-      "rank": 424,
+      "rank": 423,
       "package": "@material-ui/styles",
       "version": "4.11.5",
       "trustScore": 80,
       "confidence": 95
     },
     {
-      "rank": 425,
+      "rank": 424,
       "package": "formik",
       "version": "2.4.9",
       "trustScore": 80,
       "confidence": 95
     },
     {
-      "rank": 426,
+      "rank": 425,
       "package": "apollo-server-express",
       "version": "3.13.0",
+      "trustScore": 80,
+      "confidence": 95
+    },
+    {
+      "rank": 426,
+      "package": "bson",
+      "version": "8.0.0",
       "trustScore": 80,
       "confidence": 95
     },
@@ -2991,20 +2991,20 @@
       "rank": 427,
       "package": "@discordjs/builders",
       "version": "1.15.0",
-      "trustScore": 79.95,
+      "trustScore": 79.97,
       "confidence": 95
     },
     {
       "rank": 428,
-      "package": "kind-of",
-      "version": "6.0.3",
-      "trustScore": 79.92,
+      "package": "react-fast-compare",
+      "version": "3.2.4",
+      "trustScore": 79.93,
       "confidence": 95
     },
     {
       "rank": 429,
-      "package": "react-fast-compare",
-      "version": "3.2.4",
+      "package": "kind-of",
+      "version": "6.0.3",
       "trustScore": 79.92,
       "confidence": 95
     },
@@ -3012,55 +3012,55 @@
       "rank": 430,
       "package": "js-beautify",
       "version": "2.0.3",
-      "trustScore": 79.88,
+      "trustScore": 79.89,
       "confidence": 95
     },
     {
       "rank": 431,
       "package": "@cypress/webpack-preprocessor",
       "version": "8.0.0",
-      "trustScore": 79.84,
+      "trustScore": 79.86,
       "confidence": 95
     },
     {
       "rank": 432,
       "package": "body-parser",
       "version": "2.4.0",
-      "trustScore": 79.82,
+      "trustScore": 79.83,
       "confidence": 95
     },
     {
       "rank": 433,
+      "package": "antd",
+      "version": "6.7.4",
+      "trustScore": 79.78,
+      "confidence": 95
+    },
+    {
+      "rank": 434,
       "package": "lodash.isobject",
       "version": "3.0.2",
       "trustScore": 79.77,
       "confidence": 95
     },
     {
-      "rank": 434,
+      "rank": 435,
       "package": "lodash.mergewith",
       "version": "4.6.2",
       "trustScore": 79.76,
       "confidence": 95
     },
     {
-      "rank": 435,
+      "rank": 436,
       "package": "tsutils",
       "version": "3.21.0",
       "trustScore": 79.76,
       "confidence": 95
     },
     {
-      "rank": 436,
+      "rank": 437,
       "package": "lodash.defaultsdeep",
       "version": "4.6.1",
-      "trustScore": 79.76,
-      "confidence": 95
-    },
-    {
-      "rank": 437,
-      "package": "antd",
-      "version": "6.7.4",
       "trustScore": 79.76,
       "confidence": 95
     },
@@ -3080,302 +3080,302 @@
     },
     {
       "rank": 440,
-      "package": "cross-fetch",
-      "version": "4.1.0",
-      "trustScore": 79.75,
-      "confidence": 95
-    },
-    {
-      "rank": 441,
       "package": "framesync",
       "version": "6.1.2",
       "trustScore": 79.75,
       "confidence": 95
     },
     {
-      "rank": 442,
+      "rank": 441,
       "package": "webpack-manifest-plugin",
       "version": "6.0.1",
       "trustScore": 79.75,
       "confidence": 95
     },
     {
-      "rank": 443,
+      "rank": 442,
       "package": "resolve-url-loader",
       "version": "5.0.0",
       "trustScore": 79.75,
       "confidence": 95
     },
     {
-      "rank": 444,
+      "rank": 443,
       "package": "babel-loader",
       "version": "10.1.1",
-      "trustScore": 79.67,
+      "trustScore": 79.69,
       "confidence": 95
     },
     {
-      "rank": 445,
+      "rank": 444,
       "package": "create-hmac",
       "version": "1.1.7",
       "trustScore": 79.64,
       "confidence": 95
     },
     {
-      "rank": 446,
+      "rank": 445,
       "package": "validate-npm-package-name",
       "version": "8.0.0",
-      "trustScore": 79.6,
+      "trustScore": 79.62,
+      "confidence": 95
+    },
+    {
+      "rank": 446,
+      "package": "eslint-import-resolver-webpack",
+      "version": "0.13.11",
+      "trustScore": 79.61,
       "confidence": 95
     },
     {
       "rank": 447,
-      "package": "eslint-import-resolver-webpack",
-      "version": "0.13.11",
+      "package": "@expo/config-plugins",
+      "version": "58.0.14",
       "trustScore": 79.6,
       "confidence": 95
     },
     {
       "rank": 448,
-      "package": "@expo/config-plugins",
-      "version": "58.0.14",
-      "trustScore": 79.59,
-      "confidence": 95
-    },
-    {
-      "rank": 449,
       "package": "raf",
       "version": "3.4.1",
       "trustScore": 79.56,
       "confidence": 95
     },
     {
-      "rank": 450,
+      "rank": 449,
       "package": "expo-asset",
       "version": "58.0.21",
-      "trustScore": 79.54,
+      "trustScore": 79.56,
       "confidence": 95
     },
     {
-      "rank": 451,
+      "rank": 450,
       "package": "enquirer",
       "version": "2.4.1",
       "trustScore": 79.5,
       "confidence": 95
     },
     {
-      "rank": 452,
+      "rank": 451,
       "package": "signal-exit",
       "version": "4.1.0",
       "trustScore": 79.5,
       "confidence": 95
     },
     {
-      "rank": 453,
+      "rank": 452,
       "package": "eslint-plugin-node",
       "version": "11.1.0",
       "trustScore": 79.48,
       "confidence": 95
     },
     {
+      "rank": 453,
+      "package": "mini-css-extract-plugin",
+      "version": "2.10.2",
+      "trustScore": 79.46,
+      "confidence": 95
+    },
+    {
       "rank": 454,
       "package": "type-fest",
       "version": "6.0.3",
-      "trustScore": 79.44,
+      "trustScore": 79.45,
       "confidence": 95
     },
     {
       "rank": 455,
-      "package": "mini-css-extract-plugin",
-      "version": "2.10.2",
-      "trustScore": 79.44,
-      "confidence": 95
-    },
-    {
-      "rank": 456,
       "package": "redis-parser",
       "version": "3.0.0",
       "trustScore": 79.38,
       "confidence": 95
     },
     {
+      "rank": 456,
+      "package": "react-devtools-inline",
+      "version": "8.0.1",
+      "trustScore": 79.35,
+      "confidence": 95
+    },
+    {
       "rank": 457,
       "package": "lodash.isfunction",
       "version": "3.0.9",
-      "trustScore": 79.34,
+      "trustScore": 79.33,
       "confidence": 95
     },
     {
       "rank": 458,
-      "package": "react-devtools-inline",
-      "version": "8.0.1",
-      "trustScore": 79.34,
+      "package": "@graphql-tools/batch-execute",
+      "version": "11.0.4",
+      "trustScore": 79.33,
       "confidence": 95
     },
     {
       "rank": 459,
-      "package": "@graphql-tools/batch-execute",
-      "version": "11.0.4",
+      "package": "@aws-sdk/util-user-agent-node",
+      "version": "3.973.81",
       "trustScore": 79.31,
       "confidence": 95
     },
     {
       "rank": 460,
-      "package": "@react-navigation/drawer",
-      "version": "7.14.7",
+      "package": "@aws-sdk/util-arn-parser",
+      "version": "3.972.60",
       "trustScore": 79.31,
       "confidence": 95
     },
     {
       "rank": 461,
-      "package": "@aws-sdk/util-user-agent-node",
-      "version": "3.973.81",
+      "package": "@tiptap/react",
+      "version": "3.35.3",
       "trustScore": 79.3,
       "confidence": 95
     },
     {
       "rank": 462,
-      "package": "@aws-sdk/util-arn-parser",
-      "version": "3.972.60",
-      "trustScore": 79.3,
+      "package": "tar",
+      "version": "8.1.12",
+      "trustScore": 79.27,
       "confidence": 95
     },
     {
       "rank": 463,
-      "package": "@tiptap/react",
-      "version": "3.35.3",
-      "trustScore": 79.28,
+      "package": "webpack-bundle-analyzer",
+      "version": "5.4.3",
+      "trustScore": 79.25,
       "confidence": 95
     },
     {
       "rank": 464,
-      "package": "tar",
-      "version": "8.1.12",
+      "package": "@react-navigation/drawer",
+      "version": "7.15.0",
       "trustScore": 79.25,
       "confidence": 95
     },
     {
       "rank": 465,
-      "package": "webpack-bundle-analyzer",
-      "version": "5.4.3",
-      "trustScore": 79.24,
+      "package": "d3-time",
+      "version": "3.1.1",
+      "trustScore": 79.17,
       "confidence": 95
     },
     {
       "rank": 466,
-      "package": "d3-time",
-      "version": "3.1.1",
-      "trustScore": 79.16,
-      "confidence": 95
-    },
-    {
-      "rank": 467,
       "package": "file-loader",
       "version": "6.2.0",
       "trustScore": 79.15,
       "confidence": 95
     },
     {
-      "rank": 468,
+      "rank": 467,
       "package": "url-loader",
       "version": "4.1.1",
       "trustScore": 79.14,
       "confidence": 95
     },
     {
-      "rank": 469,
+      "rank": 468,
       "package": "eslint-webpack-plugin",
       "version": "6.0.0",
-      "trustScore": 79.08,
+      "trustScore": 79.1,
       "confidence": 95
     },
     {
-      "rank": 470,
-      "package": "nodemailer",
-      "version": "10.6.8",
-      "trustScore": 79.03,
-      "confidence": 95
-    },
-    {
-      "rank": 471,
+      "rank": 469,
       "package": "safe-buffer",
       "version": "5.2.1",
       "trustScore": 79.01,
       "confidence": 95
     },
     {
-      "rank": 472,
+      "rank": 470,
+      "package": "nodemailer",
+      "version": "10.6.10",
+      "trustScore": 79.01,
+      "confidence": 95
+    },
+    {
+      "rank": 471,
       "package": "react-beautiful-dnd",
       "version": "13.1.1",
       "trustScore": 79,
       "confidence": 95
     },
     {
-      "rank": 473,
+      "rank": 472,
       "package": "@react-native-community/eslint-config",
       "version": "3.2.0",
       "trustScore": 79,
       "confidence": 95
     },
     {
-      "rank": 474,
+      "rank": 473,
       "package": "assert-plus",
       "version": "1.0.0",
       "trustScore": 78.98,
       "confidence": 95
     },
     {
-      "rank": 475,
+      "rank": 474,
       "package": "minipass",
       "version": "7.1.3",
+      "trustScore": 78.94,
+      "confidence": 95
+    },
+    {
+      "rank": 475,
+      "package": "ts-jest",
+      "version": "29.4.15",
       "trustScore": 78.93,
       "confidence": 95
     },
     {
       "rank": 476,
-      "package": "ts-jest",
-      "version": "29.4.15",
-      "trustScore": 78.92,
+      "package": "react-spring",
+      "version": "10.0.4",
+      "trustScore": 78.93,
       "confidence": 95
     },
     {
       "rank": 477,
-      "package": "react-spring",
-      "version": "10.0.4",
-      "trustScore": 78.91,
+      "package": "postcss-loader",
+      "version": "8.2.2",
+      "trustScore": 78.92,
       "confidence": 95
     },
     {
       "rank": 478,
-      "package": "postcss-loader",
-      "version": "8.2.2",
-      "trustScore": 78.9,
-      "confidence": 95
-    },
-    {
-      "rank": 479,
       "package": "lodash.once",
       "version": "4.1.1",
       "trustScore": 78.89,
       "confidence": 95
     },
     {
-      "rank": 480,
+      "rank": 479,
       "package": "lodash.flatten",
       "version": "4.4.0",
       "trustScore": 78.89,
       "confidence": 95
     },
     {
-      "rank": 481,
+      "rank": 480,
       "package": "lodash.defaults",
       "version": "4.2.0",
       "trustScore": 78.89,
       "confidence": 95
     },
     {
-      "rank": 482,
+      "rank": 481,
       "package": "lodash.throttle",
       "version": "4.1.1",
+      "trustScore": 78.89,
+      "confidence": 95
+    },
+    {
+      "rank": 482,
+      "package": "lodash.pick",
+      "version": "4.4.0",
       "trustScore": 78.89,
       "confidence": 95
     },
@@ -3388,43 +3388,43 @@
     },
     {
       "rank": 484,
-      "package": "lodash.pick",
-      "version": "4.4.0",
-      "trustScore": 78.89,
-      "confidence": 95
-    },
-    {
-      "rank": 485,
       "package": "lodash.escape",
       "version": "4.0.1",
       "trustScore": 78.88,
       "confidence": 95
     },
     {
-      "rank": 486,
+      "rank": 485,
       "package": "ini",
       "version": "7.0.0",
-      "trustScore": 78.85,
+      "trustScore": 78.87,
+      "confidence": 95
+    },
+    {
+      "rank": 486,
+      "package": "webpack-dev-middleware",
+      "version": "8.9.1",
+      "trustScore": 78.81,
       "confidence": 95
     },
     {
       "rank": 487,
-      "package": "webpack-dev-middleware",
-      "version": "8.9.1",
-      "trustScore": 78.79,
+      "package": "readable-stream",
+      "version": "4.8.0",
+      "trustScore": 78.78,
       "confidence": 95
     },
     {
       "rank": 488,
-      "package": "readable-stream",
-      "version": "4.8.0",
+      "package": "lodash.templatesettings",
+      "version": "4.2.0",
       "trustScore": 78.76,
       "confidence": 95
     },
     {
       "rank": 489,
-      "package": "lodash.templatesettings",
-      "version": "4.2.0",
+      "package": "html-encoding-sniffer",
+      "version": "7.0.0",
       "trustScore": 78.76,
       "confidence": 95
     },
@@ -3465,36 +3465,36 @@
     },
     {
       "rank": 495,
-      "package": "html-encoding-sniffer",
-      "version": "7.0.0",
-      "trustScore": 78.74,
-      "confidence": 95
-    },
-    {
-      "rank": 496,
       "package": "lodash.isstring",
       "version": "4.0.1",
       "trustScore": 78.73,
       "confidence": 95
     },
     {
-      "rank": 497,
+      "rank": 496,
       "package": "lodash.isboolean",
       "version": "3.0.3",
       "trustScore": 78.73,
       "confidence": 95
     },
     {
-      "rank": 498,
+      "rank": 497,
       "package": "lodash.isnumber",
       "version": "3.0.3",
       "trustScore": 78.73,
       "confidence": 95
     },
     {
-      "rank": 499,
+      "rank": 498,
       "package": "common-tags",
       "version": "1.8.2",
+      "trustScore": 78.72,
+      "confidence": 95
+    },
+    {
+      "rank": 499,
+      "package": "react-router-native",
+      "version": "6.30.6",
       "trustScore": 78.72,
       "confidence": 95
     },
@@ -3507,9 +3507,9 @@
     },
     {
       "rank": 501,
-      "package": "react-router-native",
-      "version": "6.30.6",
-      "trustScore": 78.71,
+      "package": "vscode-languageserver-types",
+      "version": "3.18.6",
+      "trustScore": 78.69,
       "confidence": 95
     },
     {
@@ -3521,44 +3521,44 @@
     },
     {
       "rank": 503,
-      "package": "vscode-languageserver-types",
-      "version": "3.18.6",
+      "package": "schema-utils",
+      "version": "4.8.7",
       "trustScore": 78.67,
       "confidence": 95
     },
     {
       "rank": 504,
-      "package": "schema-utils",
-      "version": "4.8.7",
-      "trustScore": 78.66,
-      "confidence": 95
-    },
-    {
-      "rank": 505,
       "package": "@protobufjs/base64",
       "version": "1.1.2",
       "trustScore": 78.64,
       "confidence": 95
     },
     {
-      "rank": 506,
+      "rank": 505,
       "package": "webdriverio",
       "version": "10.2.0",
+      "trustScore": 78.63,
+      "confidence": 95
+    },
+    {
+      "rank": 506,
+      "package": "@opentelemetry/semantic-conventions",
+      "version": "1.45.0",
       "trustScore": 78.62,
       "confidence": 95
     },
     {
       "rank": 507,
-      "package": "@opentelemetry/semantic-conventions",
-      "version": "1.45.0",
+      "package": "node-forge",
+      "version": "1.4.5",
       "trustScore": 78.61,
       "confidence": 95
     },
     {
       "rank": 508,
-      "package": "node-forge",
-      "version": "1.4.5",
-      "trustScore": 78.6,
+      "package": "@opentelemetry/api",
+      "version": "1.10.0",
+      "trustScore": 78.61,
       "confidence": 95
     },
     {
@@ -3570,135 +3570,135 @@
     },
     {
       "rank": 510,
-      "package": "@opentelemetry/api",
-      "version": "1.10.0",
-      "trustScore": 78.59,
+      "package": "regenerate",
+      "version": "1.5.0",
+      "trustScore": 78.58,
       "confidence": 95
     },
     {
       "rank": 511,
-      "package": "regenerate",
-      "version": "1.5.0",
+      "package": "cosmiconfig",
+      "version": "10.0.1",
       "trustScore": 78.56,
       "confidence": 95
     },
     {
       "rank": 512,
-      "package": "cosmiconfig",
-      "version": "10.0.1",
-      "trustScore": 78.54,
+      "package": "expo-font",
+      "version": "58.0.12",
+      "trustScore": 78.56,
       "confidence": 95
     },
     {
       "rank": 513,
-      "package": "expo-font",
-      "version": "58.0.12",
-      "trustScore": 78.54,
+      "package": "expo-keep-awake",
+      "version": "58.0.4",
+      "trustScore": 78.56,
       "confidence": 95
     },
     {
       "rank": 514,
       "package": "stylus-loader",
       "version": "9.1.2",
-      "trustScore": 78.54,
+      "trustScore": 78.55,
       "confidence": 95
     },
     {
       "rank": 515,
-      "package": "expo-keep-awake",
-      "version": "58.0.4",
-      "trustScore": 78.54,
-      "confidence": 95
-    },
-    {
-      "rank": 516,
       "package": "@protobufjs/pool",
       "version": "1.1.0",
       "trustScore": 78.53,
       "confidence": 95
     },
     {
-      "rank": 517,
+      "rank": 516,
       "package": "object-hash",
       "version": "3.0.0",
       "trustScore": 78.5,
       "confidence": 95
     },
     {
-      "rank": 518,
+      "rank": 517,
       "package": "clsx",
       "version": "2.1.1",
       "trustScore": 78.5,
       "confidence": 95
     },
     {
-      "rank": 519,
+      "rank": 518,
       "package": "interpret",
       "version": "3.1.1",
       "trustScore": 78.5,
       "confidence": 95
     },
     {
-      "rank": 520,
+      "rank": 519,
       "package": "duplexify",
       "version": "4.1.3",
       "trustScore": 78.5,
       "confidence": 95
     },
     {
-      "rank": 521,
+      "rank": 520,
       "package": "package-json",
       "version": "10.0.1",
       "trustScore": 78.5,
       "confidence": 95
     },
     {
-      "rank": 522,
+      "rank": 521,
       "package": "node-emoji",
       "version": "2.2.0",
       "trustScore": 78.5,
       "confidence": 95
     },
     {
-      "rank": 523,
+      "rank": 522,
       "package": "unist-util-is",
       "version": "6.0.1",
       "trustScore": 78.5,
       "confidence": 95
     },
     {
-      "rank": 524,
+      "rank": 523,
       "package": "mdast-util-to-string",
       "version": "4.0.0",
       "trustScore": 78.5,
       "confidence": 95
     },
     {
-      "rank": 525,
+      "rank": 524,
       "package": "ipaddr.js",
       "version": "2.5.0",
-      "trustScore": 78.4,
+      "trustScore": 78.41,
       "confidence": 95
     },
     {
-      "rank": 526,
+      "rank": 525,
       "package": "isomorphic-fetch",
       "version": "3.0.0",
       "trustScore": 78.38,
       "confidence": 95
     },
     {
-      "rank": 527,
+      "rank": 526,
       "package": "vue-class-component",
       "version": "7.2.6",
       "trustScore": 78.37,
       "confidence": 95
     },
     {
-      "rank": 528,
+      "rank": 527,
       "package": "@react-native-firebase/app",
       "version": "27.2.0",
-      "trustScore": 78.35,
+      "trustScore": 78.37,
+      "confidence": 95
+    },
+    {
+      "rank": 528,
+      "package": "@react-stately/utils",
+      "version": "3.12.1",
+      "trustScore": 78.34,
       "confidence": 95
     },
     {
@@ -3710,225 +3710,225 @@
     },
     {
       "rank": 530,
-      "package": "@react-stately/utils",
-      "version": "3.12.1",
-      "trustScore": 78.33,
+      "package": "bignumber.js",
+      "version": "11.1.5",
+      "trustScore": 78.32,
       "confidence": 95
     },
     {
       "rank": 531,
-      "package": "bignumber.js",
-      "version": "11.1.5",
+      "package": "playwright-core",
+      "version": "1.66.1",
       "trustScore": 78.31,
       "confidence": 95
     },
     {
       "rank": 532,
-      "package": "playwright-core",
-      "version": "1.66.1",
-      "trustScore": 78.29,
+      "package": "@reduxjs/toolkit",
+      "version": "2.16.0",
+      "trustScore": 78.31,
       "confidence": 95
     },
     {
       "rank": 533,
-      "package": "@reduxjs/toolkit",
-      "version": "2.16.0",
-      "trustScore": 78.29,
+      "package": "unist-util-visit",
+      "version": "5.2.0",
+      "trustScore": 78.3,
       "confidence": 95
     },
     {
       "rank": 534,
-      "package": "unist-util-visit",
-      "version": "5.2.0",
-      "trustScore": 78.29,
+      "package": "unist-util-visit-parents",
+      "version": "6.1.0",
+      "trustScore": 78.3,
       "confidence": 95
     },
     {
       "rank": 535,
-      "package": "unist-util-visit-parents",
-      "version": "6.1.0",
-      "trustScore": 78.29,
+      "package": "@babel/preset-env",
+      "version": "8.1.5",
+      "trustScore": 78.27,
       "confidence": 95
     },
     {
       "rank": 536,
       "package": "@aws-sdk/client-sso",
-      "version": "3.1194.0",
-      "trustScore": 78.28,
+      "version": "3.1195.0",
+      "trustScore": 78.26,
       "confidence": 95
     },
     {
       "rank": 537,
       "package": "@aws-sdk/client-sts",
-      "version": "3.1194.0",
-      "trustScore": 78.28,
+      "version": "3.1195.0",
+      "trustScore": 78.26,
       "confidence": 95
     },
     {
       "rank": 538,
       "package": "@aws-sdk/client-s3",
-      "version": "3.1194.0",
-      "trustScore": 78.28,
+      "version": "3.1195.0",
+      "trustScore": 78.26,
       "confidence": 95
     },
     {
       "rank": 539,
       "package": "events",
       "version": "3.3.0",
-      "trustScore": 78.26,
-      "confidence": 95
-    },
-    {
-      "rank": 540,
-      "package": "@babel/preset-env",
-      "version": "8.1.5",
       "trustScore": 78.25,
       "confidence": 95
     },
     {
-      "rank": 541,
+      "rank": 540,
       "package": "react-query",
       "version": "3.39.3",
       "trustScore": 78.25,
       "confidence": 95
     },
     {
-      "rank": 542,
+      "rank": 541,
       "package": "@webpack-cli/info",
       "version": "3.0.1",
       "trustScore": 78.25,
       "confidence": 95
     },
     {
-      "rank": 543,
+      "rank": 542,
       "package": "react-app-rewired",
       "version": "2.2.1",
       "trustScore": 78.25,
       "confidence": 95
     },
     {
-      "rank": 544,
+      "rank": 543,
       "package": "csstype",
       "version": "3.2.4",
-      "trustScore": 78.21,
+      "trustScore": 78.23,
       "confidence": 95
     },
     {
-      "rank": 545,
+      "rank": 544,
       "package": "parseurl",
       "version": "1.3.3",
       "trustScore": 78.19,
       "confidence": 95
     },
     {
-      "rank": 546,
+      "rank": 545,
       "package": "raw-loader",
       "version": "4.0.2",
       "trustScore": 78.14,
       "confidence": 95
     },
     {
-      "rank": 547,
+      "rank": 546,
       "package": "expo-file-system",
       "version": "58.0.18",
+      "trustScore": 78.14,
+      "confidence": 95
+    },
+    {
+      "rank": 547,
+      "package": "downshift",
+      "version": "9.6.0",
       "trustScore": 78.13,
       "confidence": 95
     },
     {
       "rank": 548,
-      "package": "downshift",
-      "version": "9.6.0",
-      "trustScore": 78.12,
+      "package": "stylis",
+      "version": "4.4.0",
+      "trustScore": 78.13,
       "confidence": 95
     },
     {
       "rank": 549,
-      "package": "stylis",
-      "version": "4.4.0",
+      "package": "next-auth",
+      "version": "4.24.15",
       "trustScore": 78.11,
       "confidence": 95
     },
     {
       "rank": 550,
-      "package": "next-auth",
-      "version": "4.24.15",
+      "package": "string_decoder",
+      "version": "1.4.0",
       "trustScore": 78.1,
       "confidence": 95
     },
     {
       "rank": 551,
-      "package": "string_decoder",
-      "version": "1.4.0",
+      "package": "react-router-dom",
+      "version": "7.18.8",
       "trustScore": 78.08,
       "confidence": 95
     },
     {
       "rank": 552,
-      "package": "react-router-dom",
-      "version": "7.18.8",
-      "trustScore": 78.06,
+      "package": "webpack-dev-server",
+      "version": "6.4.1",
+      "trustScore": 78.07,
       "confidence": 95
     },
     {
       "rank": 553,
       "package": "@angular-devkit/build-angular",
       "version": "22.3.2",
-      "trustScore": 78.06,
+      "trustScore": 78.07,
       "confidence": 95
     },
     {
       "rank": 554,
-      "package": "mongodb",
-      "version": "7.10.1",
-      "trustScore": 78.06,
-      "confidence": 95
-    },
-    {
-      "rank": 555,
       "package": "node-cache",
       "version": "5.1.2",
       "trustScore": 78.06,
       "confidence": 95
     },
     {
-      "rank": 556,
-      "package": "webpack-dev-server",
-      "version": "6.4.1",
+      "rank": 555,
+      "package": "jwks-rsa",
+      "version": "4.1.0",
       "trustScore": 78.05,
       "confidence": 95
     },
     {
-      "rank": 557,
+      "rank": 556,
       "package": "thenify",
       "version": "3.3.1",
       "trustScore": 78.05,
       "confidence": 95
     },
     {
-      "rank": 558,
+      "rank": 557,
       "package": "ee-first",
       "version": "1.1.1",
-      "trustScore": 78.03,
+      "trustScore": 78.02,
+      "confidence": 95
+    },
+    {
+      "rank": 558,
+      "package": "w3c-xmlserializer",
+      "version": "6.0.0",
+      "trustScore": 78.01,
       "confidence": 95
     },
     {
       "rank": 559,
-      "package": "jwks-rsa",
-      "version": "4.1.0",
-      "trustScore": 78.03,
-      "confidence": 95
-    },
-    {
-      "rank": 560,
       "package": "babel-plugin-dynamic-import-node",
       "version": "2.3.3",
       "trustScore": 78,
       "confidence": 95
     },
     {
-      "rank": 561,
+      "rank": 560,
       "package": "log4js",
       "version": "6.9.1",
+      "trustScore": 78,
+      "confidence": 95
+    },
+    {
+      "rank": 561,
+      "package": "mongodb",
+      "version": "8.0.0",
       "trustScore": 78,
       "confidence": 95
     },
@@ -3955,120 +3955,120 @@
     },
     {
       "rank": 565,
-      "package": "w3c-xmlserializer",
-      "version": "6.0.0",
-      "trustScore": 77.99,
-      "confidence": 95
-    },
-    {
-      "rank": 566,
       "package": "handle-thing",
       "version": "2.0.1",
       "trustScore": 77.98,
       "confidence": 95
     },
     {
-      "rank": 567,
+      "rank": 566,
       "package": "makeerror",
       "version": "1.0.12",
       "trustScore": 77.95,
       "confidence": 95
     },
     {
-      "rank": 568,
+      "rank": 567,
       "package": "csv",
       "version": "6.6.4",
+      "trustScore": 77.95,
+      "confidence": 95
+    },
+    {
+      "rank": 568,
+      "package": "postcss-js",
+      "version": "5.1.1",
       "trustScore": 77.94,
       "confidence": 95
     },
     {
       "rank": 569,
-      "package": "postcss-js",
-      "version": "5.1.1",
-      "trustScore": 77.93,
-      "confidence": 95
-    },
-    {
-      "rank": 570,
       "package": "semantic-ui-react",
       "version": "2.1.5",
       "trustScore": 77.93,
       "confidence": 95
     },
     {
-      "rank": 571,
+      "rank": 570,
       "package": "@fullcalendar/interaction",
       "version": "6.1.22",
-      "trustScore": 77.9,
+      "trustScore": 77.92,
       "confidence": 95
     },
     {
-      "rank": 572,
+      "rank": 571,
       "package": "lodash.camelcase",
       "version": "4.3.0",
       "trustScore": 77.89,
       "confidence": 95
     },
     {
-      "rank": 573,
+      "rank": 572,
       "package": "lodash.flattendeep",
       "version": "4.4.0",
       "trustScore": 77.89,
       "confidence": 95
     },
     {
-      "rank": 574,
+      "rank": 573,
       "package": "lodash.kebabcase",
       "version": "4.1.1",
       "trustScore": 77.89,
       "confidence": 95
     },
     {
-      "rank": 575,
+      "rank": 574,
       "package": "lodash.snakecase",
       "version": "4.1.1",
       "trustScore": 77.89,
       "confidence": 95
     },
     {
-      "rank": 576,
+      "rank": 575,
       "package": "lodash.flow",
       "version": "3.5.0",
       "trustScore": 77.89,
       "confidence": 95
     },
     {
-      "rank": 577,
+      "rank": 576,
       "package": "lodash.escaperegexp",
       "version": "4.1.2",
       "trustScore": 77.88,
       "confidence": 95
     },
     {
-      "rank": 578,
+      "rank": 577,
       "package": "@fluentui/react-focus",
       "version": "8.10.10",
-      "trustScore": 77.86,
+      "trustScore": 77.87,
+      "confidence": 95
+    },
+    {
+      "rank": 578,
+      "package": "ts-loader",
+      "version": "10.0.0",
+      "trustScore": 77.8,
       "confidence": 95
     },
     {
       "rank": 579,
-      "package": "ts-loader",
-      "version": "10.0.0",
-      "trustScore": 77.78,
+      "package": "reselect",
+      "version": "5.4.0",
+      "trustScore": 77.77,
       "confidence": 95
     },
     {
       "rank": 580,
-      "package": "reselect",
-      "version": "5.4.0",
-      "trustScore": 77.76,
+      "package": "@svgr/webpack",
+      "version": "8.1.0",
+      "trustScore": 77.75,
       "confidence": 95
     },
     {
       "rank": 581,
-      "package": "@svgr/webpack",
-      "version": "8.1.0",
+      "package": "cross-fetch",
+      "version": "4.1.0",
       "trustScore": 77.75,
       "confidence": 95
     },
@@ -4081,72 +4081,72 @@
     },
     {
       "rank": 583,
+      "package": "pretty-bytes",
+      "version": "7.2.0",
+      "trustScore": 77.69,
+      "confidence": 95
+    },
+    {
+      "rank": 584,
       "package": "shallow-clone",
       "version": "3.0.1",
       "trustScore": 77.69,
       "confidence": 95
     },
     {
-      "rank": 584,
-      "package": "pretty-bytes",
-      "version": "7.2.0",
-      "trustScore": 77.67,
-      "confidence": 95
-    },
-    {
       "rank": 585,
       "package": "micromark-util-types",
       "version": "2.0.3",
-      "trustScore": 77.67,
+      "trustScore": 77.69,
       "confidence": 95
     },
     {
       "rank": 586,
       "package": "through2",
       "version": "5.0.14",
-      "trustScore": 77.63,
+      "trustScore": 77.64,
       "confidence": 95
     },
     {
       "rank": 587,
       "package": "tough-cookie",
       "version": "6.1.1",
-      "trustScore": 77.63,
+      "trustScore": 77.64,
       "confidence": 95
     },
     {
       "rank": 588,
       "package": "pg-connection-string",
       "version": "2.14.1",
-      "trustScore": 77.62,
+      "trustScore": 77.63,
       "confidence": 95
     },
     {
       "rank": 589,
       "package": "@testing-library/react",
       "version": "16.3.3",
-      "trustScore": 77.58,
+      "trustScore": 77.6,
       "confidence": 95
     },
     {
       "rank": 590,
       "package": "vscode-languageserver",
       "version": "11.0.2",
-      "trustScore": 77.58,
+      "trustScore": 77.59,
       "confidence": 95
     },
     {
       "rank": 591,
       "package": "expo-constants",
       "version": "58.0.16",
-      "trustScore": 77.54,
+      "trustScore": 77.56,
       "confidence": 95
     },
     {
       "rank": 592,
       "package": "eslint-import-resolver-node",
       "version": "0.4.0",
-      "trustScore": 77.5,
+      "trustScore": 77.52,
       "confidence": 95
     },
     {
@@ -4165,15 +4165,15 @@
     },
     {
       "rank": 595,
-      "package": "camel-case",
-      "version": "5.0.0",
+      "package": "@svgr/babel-plugin-svg-dynamic-title",
+      "version": "8.0.0",
       "trustScore": 77.5,
       "confidence": 95
     },
     {
       "rank": 596,
-      "package": "@svgr/babel-plugin-svg-dynamic-title",
-      "version": "8.0.0",
+      "package": "camel-case",
+      "version": "5.0.0",
       "trustScore": 77.5,
       "confidence": 95
     },
@@ -4279,14 +4279,14 @@
       "rank": 611,
       "package": "@react-spring/types",
       "version": "10.1.2",
-      "trustScore": 77.46,
+      "trustScore": 77.48,
       "confidence": 95
     },
     {
       "rank": 612,
       "package": "@react-spring/rafz",
       "version": "10.1.2",
-      "trustScore": 77.46,
+      "trustScore": 77.48,
       "confidence": 95
     },
     {
@@ -4307,68 +4307,68 @@
       "rank": 615,
       "package": "basic-auth",
       "version": "3.1.0",
-      "trustScore": 77.39,
+      "trustScore": 77.4,
       "confidence": 95
     },
     {
       "rank": 616,
       "package": "@storybook/react",
       "version": "11.0.7",
-      "trustScore": 77.31,
+      "trustScore": 77.33,
       "confidence": 95
     },
     {
       "rank": 617,
       "package": "@commitlint/lint",
       "version": "21.3.0",
-      "trustScore": 77.31,
+      "trustScore": 77.32,
       "confidence": 95
     },
     {
       "rank": 618,
       "package": "@commitlint/read",
       "version": "21.3.0",
-      "trustScore": 77.31,
+      "trustScore": 77.32,
       "confidence": 95
     },
     {
       "rank": 619,
-      "package": "encodeurl",
-      "version": "3.0.1",
-      "trustScore": 77.29,
+      "package": "playwright",
+      "version": "1.66.1",
+      "trustScore": 77.31,
       "confidence": 95
     },
     {
       "rank": 620,
-      "package": "playwright",
-      "version": "1.66.1",
-      "trustScore": 77.29,
+      "package": "@hapi/hoek",
+      "version": "11.0.8",
+      "trustScore": 77.3,
       "confidence": 95
     },
     {
       "rank": 621,
-      "package": "@hapi/hoek",
-      "version": "11.0.8",
-      "trustScore": 77.28,
+      "package": "encodeurl",
+      "version": "3.0.1",
+      "trustScore": 77.3,
       "confidence": 95
     },
     {
       "rank": 622,
       "package": "@graphql-tools/wrap",
       "version": "12.0.7",
-      "trustScore": 77.26,
+      "trustScore": 77.27,
       "confidence": 95
     },
     {
       "rank": 623,
-      "package": "@webpack-cli/configtest",
+      "package": "@webpack-cli/serve",
       "version": "3.0.1",
       "trustScore": 77.25,
       "confidence": 95
     },
     {
       "rank": 624,
-      "package": "@webpack-cli/serve",
+      "package": "@webpack-cli/configtest",
       "version": "3.0.1",
       "trustScore": 77.25,
       "confidence": 95
@@ -4391,56 +4391,56 @@
       "rank": 627,
       "package": "@octokit/types",
       "version": "19.0.0",
-      "trustScore": 77.21,
+      "trustScore": 77.22,
       "confidence": 95
     },
     {
       "rank": 628,
+      "package": "@expo/config-types",
+      "version": "58.0.3",
+      "trustScore": 77.21,
+      "confidence": 95
+    },
+    {
+      "rank": 629,
       "package": "object.pick",
       "version": "1.3.0",
       "trustScore": 77.2,
       "confidence": 95
     },
     {
-      "rank": 629,
+      "rank": 630,
       "package": "buffer-xor",
       "version": "2.0.2",
       "trustScore": 77.2,
       "confidence": 95
     },
     {
-      "rank": 630,
-      "package": "@expo/config-types",
-      "version": "58.0.3",
-      "trustScore": 77.19,
-      "confidence": 95
-    },
-    {
       "rank": 631,
       "package": "socks-proxy-agent",
       "version": "10.1.0",
-      "trustScore": 77.18,
+      "trustScore": 77.19,
       "confidence": 95
     },
     {
       "rank": 632,
       "package": "@google-cloud/storage",
       "version": "9.1.0",
-      "trustScore": 77.09,
+      "trustScore": 77.1,
       "confidence": 95
     },
     {
       "rank": 633,
       "package": "string-width",
       "version": "9.0.0",
-      "trustScore": 77.04,
+      "trustScore": 77.06,
       "confidence": 95
     },
     {
       "rank": 634,
       "package": "dompurify",
       "version": "3.5.2",
-      "trustScore": 77.01,
+      "trustScore": 77.02,
       "confidence": 95
     },
     {
@@ -4454,98 +4454,98 @@
       "rank": 636,
       "package": "postcss-import",
       "version": "17.0.1",
-      "trustScore": 76.94,
+      "trustScore": 76.95,
       "confidence": 95
     },
     {
       "rank": 637,
       "package": "ky",
       "version": "2.3.0",
-      "trustScore": 76.91,
+      "trustScore": 76.92,
       "confidence": 95
     },
     {
       "rank": 638,
       "package": "@chakra-ui/react",
       "version": "3.38.0",
-      "trustScore": 76.9,
+      "trustScore": 76.92,
       "confidence": 95
     },
     {
       "rank": 639,
       "package": "ignore",
       "version": "7.0.18",
-      "trustScore": 76.83,
+      "trustScore": 76.84,
       "confidence": 95
     },
     {
       "rank": 640,
+      "package": "@cypress/request",
+      "version": "4.0.1",
+      "trustScore": 76.84,
+      "confidence": 95
+    },
+    {
+      "rank": 641,
+      "package": "vscode-languageserver-textdocument",
+      "version": "1.0.16",
+      "trustScore": 76.84,
+      "confidence": 95
+    },
+    {
+      "rank": 642,
+      "package": "@react-native-async-storage/async-storage",
+      "version": "3.2.1",
+      "trustScore": 76.84,
+      "confidence": 95
+    },
+    {
+      "rank": 643,
       "package": "pumpify",
       "version": "2.0.1",
       "trustScore": 76.83,
       "confidence": 95
     },
     {
-      "rank": 641,
-      "package": "@cypress/request",
-      "version": "4.0.1",
-      "trustScore": 76.83,
-      "confidence": 95
-    },
-    {
-      "rank": 642,
-      "package": "vscode-languageserver-textdocument",
-      "version": "1.0.16",
-      "trustScore": 76.82,
-      "confidence": 95
-    },
-    {
-      "rank": 643,
-      "package": "@react-native-async-storage/async-storage",
-      "version": "3.2.1",
-      "trustScore": 76.82,
-      "confidence": 95
-    },
-    {
       "rank": 644,
       "package": "loader-runner",
       "version": "4.3.2",
-      "trustScore": 76.8,
+      "trustScore": 76.81,
       "confidence": 95
     },
     {
       "rank": 645,
       "package": "websocket-driver",
       "version": "0.8.3",
-      "trustScore": 76.76,
+      "trustScore": 76.78,
       "confidence": 95
     },
     {
       "rank": 646,
       "package": "@protobufjs/fetch",
       "version": "1.1.1",
-      "trustScore": 76.73,
+      "trustScore": 76.75,
       "confidence": 95
     },
     {
       "rank": 647,
+      "package": "@protobufjs/eventemitter",
+      "version": "1.1.1",
+      "trustScore": 76.68,
+      "confidence": 95
+    },
+    {
+      "rank": 648,
       "package": "lodash._reinterpolate",
       "version": "3.0.0",
       "trustScore": 76.68,
       "confidence": 95
     },
     {
-      "rank": 648,
-      "package": "@protobufjs/eventemitter",
-      "version": "1.1.1",
-      "trustScore": 76.67,
-      "confidence": 95
-    },
-    {
       "rank": 649,
       "package": "lowdb",
       "version": "8.0.3",
-      "trustScore": 76.59,
+      "trustScore": 76.6,
       "confidence": 95
     },
     {
@@ -4634,72 +4634,72 @@
     },
     {
       "rank": 662,
+      "package": "@react-spring/animated",
+      "version": "10.1.2",
+      "trustScore": 76.48,
+      "confidence": 95
+    },
+    {
+      "rank": 663,
+      "package": "@react-spring/shared",
+      "version": "10.1.2",
+      "trustScore": 76.48,
+      "confidence": 95
+    },
+    {
+      "rank": 664,
+      "package": "@react-spring/core",
+      "version": "10.1.2",
+      "trustScore": 76.48,
+      "confidence": 95
+    },
+    {
+      "rank": 665,
+      "package": "@react-spring/web",
+      "version": "10.1.2",
+      "trustScore": 76.48,
+      "confidence": 95
+    },
+    {
+      "rank": 666,
       "package": "gzip-size",
       "version": "7.0.0",
       "trustScore": 76.48,
       "confidence": 95
     },
     {
-      "rank": 663,
-      "package": "@react-spring/animated",
-      "version": "10.1.2",
-      "trustScore": 76.46,
-      "confidence": 95
-    },
-    {
-      "rank": 664,
-      "package": "@react-spring/shared",
-      "version": "10.1.2",
-      "trustScore": 76.46,
-      "confidence": 95
-    },
-    {
-      "rank": 665,
-      "package": "@react-spring/core",
-      "version": "10.1.2",
-      "trustScore": 76.46,
-      "confidence": 95
-    },
-    {
-      "rank": 666,
-      "package": "@react-spring/web",
-      "version": "10.1.2",
-      "trustScore": 76.46,
-      "confidence": 95
-    },
-    {
       "rank": 667,
       "package": "@react-spring/three",
       "version": "10.1.2",
-      "trustScore": 76.46,
+      "trustScore": 76.48,
       "confidence": 95
     },
     {
       "rank": 668,
       "package": "@react-spring/native",
       "version": "10.1.2",
-      "trustScore": 76.46,
+      "trustScore": 76.48,
       "confidence": 95
     },
     {
       "rank": 669,
       "package": "@react-spring/konva",
       "version": "10.1.2",
-      "trustScore": 76.46,
+      "trustScore": 76.48,
       "confidence": 95
     },
     {
       "rank": 670,
       "package": "@react-spring/zdog",
       "version": "10.1.2",
-      "trustScore": 76.46,
+      "trustScore": 76.48,
       "confidence": 95
     },
     {
       "rank": 671,
       "package": "resolve.exports",
       "version": "2.0.4",
-      "trustScore": 76.45,
+      "trustScore": 76.46,
       "confidence": 95
     },
     {
@@ -4720,69 +4720,69 @@
       "rank": 674,
       "package": "qs",
       "version": "6.17.2",
-      "trustScore": 76.4,
+      "trustScore": 76.42,
       "confidence": 95
     },
     {
       "rank": 675,
       "package": "lodash.template",
       "version": "4.18.1",
-      "trustScore": 76.36,
+      "trustScore": 76.37,
       "confidence": 95
     },
     {
       "rank": 676,
       "package": "emittery",
       "version": "2.2.0",
-      "trustScore": 76.34,
+      "trustScore": 76.36,
       "confidence": 95
     },
     {
       "rank": 677,
       "package": "@pmmmwh/react-refresh-webpack-plugin",
       "version": "0.6.3",
-      "trustScore": 76.34,
+      "trustScore": 76.35,
       "confidence": 95
     },
     {
       "rank": 678,
       "package": "@react-aria/utils",
       "version": "3.34.1",
-      "trustScore": 76.33,
+      "trustScore": 76.34,
       "confidence": 95
     },
     {
       "rank": 679,
       "package": "@react-aria/interactions",
       "version": "3.28.1",
-      "trustScore": 76.33,
+      "trustScore": 76.34,
       "confidence": 95
     },
     {
       "rank": 680,
-      "package": "extend-shallow",
-      "version": "3.0.2",
-      "trustScore": 76.3,
+      "package": "react-content-loader",
+      "version": "7.1.2",
+      "trustScore": 76.32,
       "confidence": 95
     },
     {
       "rank": 681,
       "package": "prisma",
       "version": "8.0.0-rc.45",
-      "trustScore": 76.3,
+      "trustScore": 76.31,
       "confidence": 95
     },
     {
       "rank": 682,
-      "package": "webpack-node-externals",
-      "version": "3.0.0",
+      "package": "extend-shallow",
+      "version": "3.0.2",
       "trustScore": 76.3,
       "confidence": 95
     },
     {
       "rank": 683,
-      "package": "react-content-loader",
-      "version": "7.1.2",
+      "package": "webpack-node-externals",
+      "version": "3.0.0",
       "trustScore": 76.3,
       "confidence": 95
     },
@@ -4790,56 +4790,56 @@
       "rank": 684,
       "package": "react-hook-form",
       "version": "7.94.0",
-      "trustScore": 76.28,
+      "trustScore": 76.29,
       "confidence": 95
     },
     {
       "rank": 685,
       "package": "minimatch",
-      "version": "11.0.20",
-      "trustScore": 76.25,
+      "version": "11.0.21",
+      "trustScore": 76.26,
       "confidence": 95
     },
     {
       "rank": 686,
       "package": "ua-parser-js",
       "version": "2.0.11",
-      "trustScore": 76.18,
+      "trustScore": 76.19,
       "confidence": 95
     },
     {
       "rank": 687,
+      "package": "p-retry",
+      "version": "9.0.0",
+      "trustScore": 76.18,
+      "confidence": 95
+    },
+    {
+      "rank": 688,
       "package": "typedarray-to-buffer",
       "version": "4.0.0",
       "trustScore": 76.18,
       "confidence": 95
     },
     {
-      "rank": 688,
-      "package": "is-buffer",
-      "version": "2.0.5",
-      "trustScore": 76.16,
-      "confidence": 95
-    },
-    {
       "rank": 689,
-      "package": "p-retry",
-      "version": "9.0.0",
-      "trustScore": 76.16,
+      "package": "p-timeout",
+      "version": "8.1.0",
+      "trustScore": 76.18,
       "confidence": 95
     },
     {
       "rank": 690,
-      "package": "p-timeout",
-      "version": "8.1.0",
+      "package": "@rollup/plugin-node-resolve",
+      "version": "16.1.0",
       "trustScore": 76.16,
       "confidence": 95
     },
     {
       "rank": 691,
-      "package": "@rollup/plugin-node-resolve",
-      "version": "16.1.0",
-      "trustScore": 76.15,
+      "package": "is-buffer",
+      "version": "2.0.5",
+      "trustScore": 76.16,
       "confidence": 95
     },
     {
@@ -4853,42 +4853,42 @@
       "rank": 693,
       "package": "vfile-message",
       "version": "4.0.4",
-      "trustScore": 76.11,
+      "trustScore": 76.12,
       "confidence": 95
     },
     {
       "rank": 694,
       "package": "methods",
       "version": "2.0.0",
-      "trustScore": 76.1,
+      "trustScore": 76.11,
       "confidence": 95
     },
     {
       "rank": 695,
       "package": "@ngtools/webpack",
       "version": "22.3.2",
-      "trustScore": 76.06,
+      "trustScore": 76.07,
       "confidence": 95
     },
     {
       "rank": 696,
-      "package": "electron-to-chromium",
-      "version": "1.5.513",
+      "package": "css-declaration-sorter",
+      "version": "7.4.0",
       "trustScore": 76.04,
       "confidence": 95
     },
     {
       "rank": 697,
-      "package": "css-declaration-sorter",
-      "version": "7.4.0",
+      "package": "unbzip2-stream",
+      "version": "1.4.3",
       "trustScore": 76.03,
       "confidence": 95
     },
     {
       "rank": 698,
-      "package": "unbzip2-stream",
-      "version": "1.4.3",
-      "trustScore": 76.03,
+      "package": "electron-to-chromium",
+      "version": "1.5.514",
+      "trustScore": 76,
       "confidence": 95
     },
     {
@@ -4930,48 +4930,48 @@
       "rank": 704,
       "package": "glob-parent",
       "version": "7.0.0",
-      "trustScore": 75.96,
+      "trustScore": 75.97,
       "confidence": 95
     },
     {
       "rank": 705,
-      "package": "postcss-pseudo-class-any-link",
-      "version": "11.0.1",
-      "trustScore": 75.94,
+      "package": "react-error-boundary",
+      "version": "6.1.7",
+      "trustScore": 75.95,
       "confidence": 95
     },
     {
       "rank": 706,
-      "package": "react-error-boundary",
-      "version": "6.1.7",
-      "trustScore": 75.93,
+      "package": "postcss-pseudo-class-any-link",
+      "version": "11.0.1",
+      "trustScore": 75.95,
       "confidence": 95
     },
     {
       "rank": 707,
+      "package": "@parcel/node-resolver-core",
+      "version": "3.7.4",
+      "trustScore": 75.93,
+      "confidence": 95
+    },
+    {
+      "rank": 708,
       "package": "create-require",
       "version": "1.1.1",
       "trustScore": 75.93,
       "confidence": 95
     },
     {
-      "rank": 708,
-      "package": "@parcel/node-resolver-core",
-      "version": "3.7.4",
-      "trustScore": 75.91,
-      "confidence": 95
-    },
-    {
       "rank": 709,
-      "package": "lodash.isinteger",
-      "version": "4.0.4",
-      "trustScore": 75.89,
+      "package": "memoize-one",
+      "version": "7.0.0",
+      "trustScore": 75.9,
       "confidence": 95
     },
     {
       "rank": 710,
-      "package": "memoize-one",
-      "version": "7.0.0",
+      "package": "lodash.isinteger",
+      "version": "4.0.4",
       "trustScore": 75.89,
       "confidence": 95
     },
@@ -4986,35 +4986,35 @@
       "rank": 712,
       "package": "copy-webpack-plugin",
       "version": "14.0.0",
-      "trustScore": 75.77,
+      "trustScore": 75.78,
       "confidence": 95
     },
     {
       "rank": 713,
       "package": "compression-webpack-plugin",
       "version": "12.0.0",
-      "trustScore": 75.77,
+      "trustScore": 75.78,
       "confidence": 95
     },
     {
       "rank": 714,
+      "package": "react-native-webview",
+      "version": "14.0.1",
+      "trustScore": 75.77,
+      "confidence": 95
+    },
+    {
+      "rank": 715,
       "package": "xtend",
       "version": "4.0.2",
       "trustScore": 75.76,
       "confidence": 95
     },
     {
-      "rank": 715,
+      "rank": 716,
       "package": "delayed-stream",
       "version": "1.0.0",
-      "trustScore": 75.76,
-      "confidence": 95
-    },
-    {
-      "rank": 716,
-      "package": "react-native-webview",
-      "version": "14.0.1",
-      "trustScore": 75.76,
+      "trustScore": 75.75,
       "confidence": 95
     },
     {
@@ -5049,28 +5049,28 @@
       "rank": 721,
       "package": "flatted",
       "version": "3.6.1",
-      "trustScore": 75.72,
+      "trustScore": 75.74,
       "confidence": 95
     },
     {
       "rank": 722,
-      "package": "@cypress/webpack-dev-server",
-      "version": "6.2.5",
+      "package": "is-accessor-descriptor",
+      "version": "3.0.6",
       "trustScore": 75.72,
       "confidence": 95
     },
     {
       "rank": 723,
-      "package": "is-accessor-descriptor",
-      "version": "3.0.6",
-      "trustScore": 75.71,
+      "package": "chai",
+      "version": "6.3.0",
+      "trustScore": 75.63,
       "confidence": 95
     },
     {
       "rank": 724,
-      "package": "chai",
-      "version": "6.3.0",
-      "trustScore": 75.61,
+      "package": "react-draggable",
+      "version": "5.0.0",
+      "trustScore": 75.58,
       "confidence": 95
     },
     {
@@ -5082,22 +5082,22 @@
     },
     {
       "rank": 726,
-      "package": "react-draggable",
-      "version": "5.0.0",
+      "package": "typedoc",
+      "version": "0.28.20",
       "trustScore": 75.57,
       "confidence": 95
     },
     {
       "rank": 727,
-      "package": "typedoc",
-      "version": "0.28.20",
-      "trustScore": 75.55,
+      "package": "rimraf",
+      "version": "6.1.6",
+      "trustScore": 75.52,
       "confidence": 95
     },
     {
       "rank": 728,
-      "package": "rimraf",
-      "version": "6.1.6",
+      "package": "chardet",
+      "version": "2.2.1",
       "trustScore": 75.51,
       "confidence": 95
     },
@@ -5124,267 +5124,267 @@
     },
     {
       "rank": 732,
+      "package": "@cypress/webpack-dev-server",
+      "version": "6.3.0",
+      "trustScore": 75.5,
+      "confidence": 95
+    },
+    {
+      "rank": 733,
       "package": "sponge-case",
       "version": "2.0.3",
       "trustScore": 75.5,
       "confidence": 95
     },
     {
-      "rank": 733,
+      "rank": 734,
       "package": "clone-response",
       "version": "2.0.0",
       "trustScore": 75.5,
       "confidence": 95
     },
     {
-      "rank": 734,
+      "rank": 735,
       "package": "unist-util-stringify-position",
       "version": "4.0.0",
       "trustScore": 75.5,
       "confidence": 95
     },
     {
-      "rank": 735,
+      "rank": 736,
       "package": "rechoir",
       "version": "1.0.0",
-      "trustScore": 75.44,
-      "confidence": 95
-    },
-    {
-      "rank": 736,
-      "package": "react-day-picker",
-      "version": "10.0.3",
-      "trustScore": 75.35,
+      "trustScore": 75.45,
       "confidence": 95
     },
     {
       "rank": 737,
-      "package": "@typescript-eslint/types",
-      "version": "8.76.0",
-      "trustScore": 75.34,
+      "package": "react-day-picker",
+      "version": "10.0.3",
+      "trustScore": 75.37,
       "confidence": 95
     },
     {
       "rank": 738,
-      "package": "@typescript-eslint/visitor-keys",
-      "version": "8.76.0",
-      "trustScore": 75.34,
+      "package": "react-native-web",
+      "version": "0.22.0",
+      "trustScore": 75.36,
       "confidence": 95
     },
     {
       "rank": 739,
-      "package": "@typescript-eslint/scope-manager",
-      "version": "8.76.0",
+      "package": "enhanced-resolve",
+      "version": "5.27.3",
       "trustScore": 75.34,
       "confidence": 95
     },
     {
       "rank": 740,
-      "package": "@typescript-eslint/utils",
-      "version": "8.76.0",
+      "package": "react-native",
+      "version": "0.89.1",
       "trustScore": 75.34,
       "confidence": 95
     },
     {
       "rank": 741,
-      "package": "react-native-web",
-      "version": "0.22.0",
-      "trustScore": 75.34,
+      "package": "js-cookie",
+      "version": "3.0.8",
+      "trustScore": 75.33,
       "confidence": 95
     },
     {
       "rank": 742,
-      "package": "enhanced-resolve",
-      "version": "5.27.3",
+      "package": "domhandler",
+      "version": "6.0.1",
       "trustScore": 75.33,
       "confidence": 95
     },
     {
       "rank": 743,
-      "package": "react-native",
-      "version": "0.89.1",
-      "trustScore": 75.33,
-      "confidence": 95
-    },
-    {
-      "rank": 744,
-      "package": "js-cookie",
-      "version": "3.0.8",
+      "package": "create-next-app",
+      "version": "16.5.3",
       "trustScore": 75.32,
       "confidence": 95
     },
     {
-      "rank": 745,
-      "package": "domhandler",
-      "version": "6.0.1",
+      "rank": 744,
+      "package": "@assemblyscript/loader",
+      "version": "0.28.21",
       "trustScore": 75.31,
       "confidence": 95
     },
     {
-      "rank": 746,
-      "package": "@assemblyscript/loader",
-      "version": "0.28.21",
-      "trustScore": 75.3,
-      "confidence": 95
-    },
-    {
-      "rank": 747,
-      "package": "create-next-app",
-      "version": "16.5.3",
-      "trustScore": 75.3,
-      "confidence": 95
-    },
-    {
-      "rank": 748,
+      "rank": 745,
       "package": "escape-goat",
       "version": "4.0.0",
       "trustScore": 75.29,
       "confidence": 95
     },
     {
-      "rank": 749,
+      "rank": 746,
       "package": "scroll-into-view-if-needed",
       "version": "3.2.1",
-      "trustScore": 75.28,
+      "trustScore": 75.29,
+      "confidence": 95
+    },
+    {
+      "rank": 747,
+      "package": "mime",
+      "version": "4.1.2",
+      "trustScore": 75.26,
+      "confidence": 95
+    },
+    {
+      "rank": 748,
+      "package": "@typescript-eslint/visitor-keys",
+      "version": "8.77.0",
+      "trustScore": 75.26,
+      "confidence": 95
+    },
+    {
+      "rank": 749,
+      "package": "@typescript-eslint/types",
+      "version": "8.77.0",
+      "trustScore": 75.26,
       "confidence": 95
     },
     {
       "rank": 750,
-      "package": "mime",
-      "version": "4.1.2",
-      "trustScore": 75.25,
+      "package": "@typescript-eslint/scope-manager",
+      "version": "8.77.0",
+      "trustScore": 75.26,
       "confidence": 95
     },
     {
       "rank": 751,
+      "package": "@typescript-eslint/utils",
+      "version": "8.77.0",
+      "trustScore": 75.26,
+      "confidence": 95
+    },
+    {
+      "rank": 752,
+      "package": "css-select",
+      "version": "7.0.0",
+      "trustScore": 75.26,
+      "confidence": 95
+    },
+    {
+      "rank": 753,
+      "package": "http-proxy-middleware",
+      "version": "4.2.2",
+      "trustScore": 75.25,
+      "confidence": 95
+    },
+    {
+      "rank": 754,
       "package": "case-sensitive-paths-webpack-plugin",
       "version": "2.4.0",
       "trustScore": 75.25,
       "confidence": 95
     },
     {
-      "rank": 752,
-      "package": "http-proxy-middleware",
-      "version": "4.2.2",
-      "trustScore": 75.24,
-      "confidence": 95
-    },
-    {
-      "rank": 753,
-      "package": "css-select",
-      "version": "7.0.0",
-      "trustScore": 75.24,
-      "confidence": 95
-    },
-    {
-      "rank": 754,
+      "rank": 755,
       "package": "err-code",
       "version": "3.0.1",
       "trustScore": 75.24,
       "confidence": 95
     },
     {
-      "rank": 755,
-      "package": "diff",
-      "version": "9.0.0",
-      "trustScore": 75.2,
-      "confidence": 95
-    },
-    {
       "rank": 756,
-      "package": "sequelize",
-      "version": "6.37.8",
-      "trustScore": 75.2,
+      "package": "n",
+      "version": "12.0.0",
+      "trustScore": 75.22,
       "confidence": 95
     },
     {
       "rank": 757,
-      "package": "n",
-      "version": "12.0.0",
-      "trustScore": 75.2,
+      "package": "diff",
+      "version": "9.0.0",
+      "trustScore": 75.21,
       "confidence": 95
     },
     {
       "rank": 758,
-      "package": "hoist-non-react-statics",
-      "version": "3.3.2",
-      "trustScore": 75.18,
+      "package": "sequelize",
+      "version": "6.37.8",
+      "trustScore": 75.21,
       "confidence": 95
     },
     {
       "rank": 759,
       "package": "http-proxy-agent",
       "version": "9.1.0",
-      "trustScore": 75.18,
+      "trustScore": 75.19,
       "confidence": 95
     },
     {
       "rank": 760,
+      "package": "hoist-non-react-statics",
+      "version": "3.3.2",
+      "trustScore": 75.17,
+      "confidence": 95
+    },
+    {
+      "rank": 761,
       "package": "bluebird",
       "version": "3.7.2",
       "trustScore": 75.13,
       "confidence": 95
     },
     {
-      "rank": 761,
+      "rank": 762,
       "package": "react-helmet-async",
       "version": "3.2.0",
-      "trustScore": 75.12,
-      "confidence": 95
-    },
-    {
-      "rank": 762,
-      "package": "colord",
-      "version": "2.14.1",
-      "trustScore": 75.1,
+      "trustScore": 75.13,
       "confidence": 95
     },
     {
       "rank": 763,
-      "package": "lilconfig",
-      "version": "3.1.5",
-      "trustScore": 75.06,
+      "package": "colord",
+      "version": "2.14.1",
+      "trustScore": 75.12,
       "confidence": 95
     },
     {
       "rank": 764,
-      "package": "spdx-license-ids",
-      "version": "3.0.24",
-      "trustScore": 75.05,
+      "package": "lilconfig",
+      "version": "3.1.5",
+      "trustScore": 75.08,
       "confidence": 95
     },
     {
       "rank": 765,
-      "package": "@nestjs/platform-socket.io",
-      "version": "12.7.3",
-      "trustScore": 75.04,
+      "package": "spdx-license-ids",
+      "version": "3.0.24",
+      "trustScore": 75.07,
       "confidence": 95
     },
     {
       "rank": 766,
-      "package": "webpack",
-      "version": "5.114.1",
-      "trustScore": 75.02,
+      "package": "css-what",
+      "version": "8.1.0",
+      "trustScore": 75.03,
       "confidence": 95
     },
     {
       "rank": 767,
-      "package": "chardet",
-      "version": "2.2.0",
+      "package": "react-syntax-highlighter",
+      "version": "16.1.2",
       "trustScore": 75.02,
       "confidence": 95
     },
     {
       "rank": 768,
-      "package": "css-what",
-      "version": "8.1.0",
-      "trustScore": 75.01,
+      "package": "react-colorful",
+      "version": "5.9.0",
+      "trustScore": 75.02,
       "confidence": 95
     },
     {
       "rank": 769,
-      "package": "react-syntax-highlighter",
-      "version": "16.1.2",
+      "package": "@nestjs/platform-socket.io",
+      "version": "12.7.4",
       "trustScore": 75.01,
       "confidence": 95
     },
@@ -5397,58 +5397,58 @@
     },
     {
       "rank": 771,
-      "package": "react-colorful",
-      "version": "5.9.0",
-      "trustScore": 75,
+      "package": "fs-extra",
+      "version": "11.4.1",
+      "trustScore": 74.99,
       "confidence": 95
     },
     {
       "rank": 772,
+      "package": "webpack",
+      "version": "5.114.2",
+      "trustScore": 74.99,
+      "confidence": 95
+    },
+    {
+      "rank": 773,
+      "package": "pm2",
+      "version": "7.1.4",
+      "trustScore": 74.99,
+      "confidence": 95
+    },
+    {
+      "rank": 774,
       "package": "is-extglob",
       "version": "2.1.1",
       "trustScore": 74.99,
       "confidence": 95
     },
     {
-      "rank": 773,
-      "package": "fs-extra",
-      "version": "11.4.1",
-      "trustScore": 74.98,
-      "confidence": 95
-    },
-    {
-      "rank": 774,
-      "package": "pm2",
-      "version": "7.1.4",
-      "trustScore": 74.98,
-      "confidence": 95
-    },
-    {
       "rank": 775,
       "package": "fork-ts-checker-webpack-plugin",
       "version": "9.2.4",
-      "trustScore": 74.95,
+      "trustScore": 74.97,
       "confidence": 95
     },
     {
       "rank": 776,
       "package": "c8",
       "version": "12.0.0",
-      "trustScore": 74.94,
+      "trustScore": 74.95,
       "confidence": 95
     },
     {
       "rank": 777,
       "package": "gaxios",
       "version": "8.4.0",
-      "trustScore": 74.93,
+      "trustScore": 74.94,
       "confidence": 95
     },
     {
       "rank": 778,
       "package": "@fluentui/react",
       "version": "8.125.11",
-      "trustScore": 74.86,
+      "trustScore": 74.87,
       "confidence": 95
     },
     {
@@ -5483,48 +5483,48 @@
       "rank": 783,
       "package": "requires-port",
       "version": "1.0.0",
-      "trustScore": 74.66,
+      "trustScore": 74.65,
       "confidence": 95
     },
     {
       "rank": 784,
       "package": "pg-protocol",
       "version": "1.16.1",
-      "trustScore": 74.62,
+      "trustScore": 74.63,
       "confidence": 95
     },
     {
       "rank": 785,
       "package": "@sindresorhus/is",
       "version": "8.1.0",
-      "trustScore": 74.56,
+      "trustScore": 74.58,
       "confidence": 95
     },
     {
       "rank": 786,
+      "package": "crypto-random-string",
+      "version": "6.0.0",
+      "trustScore": 74.58,
+      "confidence": 95
+    },
+    {
+      "rank": 787,
       "package": "neo-async",
       "version": "2.6.2",
       "trustScore": 74.56,
       "confidence": 95
     },
     {
-      "rank": 787,
-      "package": "crypto-random-string",
-      "version": "6.0.0",
+      "rank": 788,
+      "package": "ava",
+      "version": "8.6.0",
       "trustScore": 74.56,
       "confidence": 95
     },
     {
-      "rank": 788,
+      "rank": 789,
       "package": "immediate",
       "version": "3.3.0",
-      "trustScore": 74.54,
-      "confidence": 95
-    },
-    {
-      "rank": 789,
-      "package": "ava",
-      "version": "8.6.0",
       "trustScore": 74.54,
       "confidence": 95
     },
@@ -5588,21 +5588,21 @@
       "rank": 798,
       "package": "pg-pool",
       "version": "3.14.0",
-      "trustScore": 74.47,
+      "trustScore": 74.48,
       "confidence": 95
     },
     {
       "rank": 799,
       "package": "npm",
       "version": "12.2.3",
-      "trustScore": 74.45,
+      "trustScore": 74.47,
       "confidence": 95
     },
     {
       "rank": 800,
       "package": "normalize-url",
       "version": "10.0.0",
-      "trustScore": 74.42,
+      "trustScore": 74.44,
       "confidence": 95
     },
     {
@@ -5614,79 +5614,79 @@
     },
     {
       "rank": 802,
+      "package": "superagent",
+      "version": "10.4.2",
+      "trustScore": 74.36,
+      "confidence": 95
+    },
+    {
+      "rank": 803,
+      "package": "react-virtualized",
+      "version": "10.0.2",
+      "trustScore": 74.36,
+      "confidence": 95
+    },
+    {
+      "rank": 804,
       "package": "has-value",
       "version": "2.0.2",
       "trustScore": 74.36,
       "confidence": 95
     },
     {
-      "rank": 803,
-      "package": "superagent",
-      "version": "10.4.2",
-      "trustScore": 74.35,
-      "confidence": 95
-    },
-    {
-      "rank": 804,
-      "package": "react-virtualized",
-      "version": "10.0.2",
-      "trustScore": 74.35,
-      "confidence": 95
-    },
-    {
       "rank": 805,
-      "package": "@typescript-eslint/typescript-estree",
-      "version": "8.76.0",
-      "trustScore": 74.34,
-      "confidence": 95
-    },
-    {
-      "rank": 806,
-      "package": "@typescript-eslint/parser",
-      "version": "8.76.0",
-      "trustScore": 74.34,
-      "confidence": 95
-    },
-    {
-      "rank": 807,
-      "package": "@typescript-eslint/type-utils",
-      "version": "8.76.0",
-      "trustScore": 74.34,
-      "confidence": 95
-    },
-    {
-      "rank": 808,
       "package": "has-values",
       "version": "2.0.1",
       "trustScore": 74.33,
       "confidence": 95
     },
     {
-      "rank": 809,
-      "package": "@sentry/node",
-      "version": "11.28.0",
-      "trustScore": 74.3,
+      "rank": 806,
+      "package": "react-element-to-jsx-string",
+      "version": "18.0.0",
+      "trustScore": 74.29,
       "confidence": 95
     },
     {
-      "rank": 810,
-      "package": "react-element-to-jsx-string",
-      "version": "18.0.0",
+      "rank": 807,
+      "package": "stylelint",
+      "version": "18.2.0",
       "trustScore": 74.27,
       "confidence": 95
     },
     {
+      "rank": 808,
+      "package": "msw",
+      "version": "3.0.13",
+      "trustScore": 74.27,
+      "confidence": 95
+    },
+    {
+      "rank": 809,
+      "package": "@typescript-eslint/type-utils",
+      "version": "8.77.0",
+      "trustScore": 74.26,
+      "confidence": 95
+    },
+    {
+      "rank": 810,
+      "package": "@typescript-eslint/typescript-estree",
+      "version": "8.77.0",
+      "trustScore": 74.26,
+      "confidence": 95
+    },
+    {
       "rank": 811,
-      "package": "stylelint",
-      "version": "18.2.0",
+      "package": "@typescript-eslint/parser",
+      "version": "8.77.0",
       "trustScore": 74.26,
       "confidence": 95
     },
     {
       "rank": 812,
-      "package": "msw",
-      "version": "3.0.13",
-      "trustScore": 74.25,
+      "package": "@sentry/node",
+      "version": "11.29.0",
+      "trustScore": 74.26,
       "confidence": 95
     },
     {
@@ -5700,7 +5700,7 @@
       "rank": 814,
       "package": "compute-scroll-into-view",
       "version": "4.0.0",
-      "trustScore": 74.21,
+      "trustScore": 74.23,
       "confidence": 95
     },
     {
@@ -5714,104 +5714,104 @@
       "rank": 816,
       "package": "https-proxy-agent",
       "version": "9.1.0",
-      "trustScore": 74.18,
+      "trustScore": 74.19,
       "confidence": 95
     },
     {
       "rank": 817,
       "package": "@grafana/e2e-selectors",
       "version": "13.4.0",
-      "trustScore": 74.17,
+      "trustScore": 74.19,
       "confidence": 95
     },
     {
       "rank": 818,
       "package": "nodemon",
       "version": "3.1.14",
-      "trustScore": 74.15,
+      "trustScore": 74.17,
       "confidence": 95
     },
     {
       "rank": 819,
       "package": "@testing-library/user-event",
       "version": "14.6.15",
-      "trustScore": 74.15,
+      "trustScore": 74.16,
       "confidence": 95
     },
     {
       "rank": 820,
       "package": "data-uri-to-buffer",
       "version": "8.0.0",
-      "trustScore": 74.11,
+      "trustScore": 74.13,
       "confidence": 95
     },
     {
       "rank": 821,
       "package": "react-dropzone",
       "version": "20.2.3",
-      "trustScore": 74.09,
+      "trustScore": 74.11,
       "confidence": 95
     },
     {
       "rank": 822,
       "package": "marked",
       "version": "18.4.2",
-      "trustScore": 74.08,
+      "trustScore": 74.1,
       "confidence": 95
     },
     {
       "rank": 823,
       "package": "firebase",
       "version": "13.5.1",
-      "trustScore": 74.08,
+      "trustScore": 74.1,
       "confidence": 95
     },
     {
       "rank": 824,
       "package": "string-length",
       "version": "7.0.1",
-      "trustScore": 74.07,
+      "trustScore": 74.08,
       "confidence": 95
     },
     {
       "rank": 825,
       "package": "puppeteer",
       "version": "26.3.0",
-      "trustScore": 74.05,
+      "trustScore": 74.07,
       "confidence": 95
     },
     {
       "rank": 826,
       "package": "sass-loader",
       "version": "17.2.0",
-      "trustScore": 74.04,
+      "trustScore": 74.05,
       "confidence": 95
     },
     {
       "rank": 827,
-      "package": "@nestjs/platform-express",
-      "version": "12.7.3",
-      "trustScore": 74.04,
+      "package": "less-loader",
+      "version": "13.1.3",
+      "trustScore": 74.05,
       "confidence": 95
     },
     {
       "rank": 828,
-      "package": "@nestjs/platform-fastify",
-      "version": "12.7.3",
-      "trustScore": 74.04,
+      "package": "ramda",
+      "version": "0.33.0",
+      "trustScore": 74.02,
       "confidence": 95
     },
     {
       "rank": 829,
-      "package": "less-loader",
-      "version": "13.1.3",
-      "trustScore": 74.04,
+      "package": "@nestjs/platform-express",
+      "version": "12.7.4",
+      "trustScore": 74.01,
       "confidence": 95
     },
     {
       "rank": 830,
-      "package": "ramda",
-      "version": "0.33.0",
+      "package": "@nestjs/platform-fastify",
+      "version": "12.7.4",
       "trustScore": 74.01,
       "confidence": 95
     },
@@ -5819,62 +5819,62 @@
       "rank": 831,
       "package": "@grpc/grpc-js",
       "version": "1.14.7",
-      "trustScore": 73.97,
+      "trustScore": 73.98,
       "confidence": 95
     },
     {
       "rank": 832,
       "package": "onetime",
       "version": "8.0.0",
-      "trustScore": 73.91,
+      "trustScore": 73.92,
       "confidence": 95
     },
     {
       "rank": 833,
+      "package": "discord.js",
+      "version": "14.28.1",
+      "trustScore": 73.91,
+      "confidence": 95
+    },
+    {
+      "rank": 834,
+      "package": "react-docgen",
+      "version": "8.0.5",
+      "trustScore": 73.9,
+      "confidence": 95
+    },
+    {
+      "rank": 835,
       "package": "css.escape",
       "version": "1.5.1",
       "trustScore": 73.9,
       "confidence": 95
     },
     {
-      "rank": 834,
-      "package": "discord.js",
-      "version": "14.28.1",
-      "trustScore": 73.9,
-      "confidence": 95
-    },
-    {
-      "rank": 835,
-      "package": "react-docgen",
-      "version": "8.0.5",
-      "trustScore": 73.89,
-      "confidence": 95
-    },
-    {
       "rank": 836,
       "package": "postcss-place",
       "version": "11.0.1",
-      "trustScore": 73.84,
+      "trustScore": 73.85,
       "confidence": 95
     },
     {
       "rank": 837,
+      "package": "@react-types/shared",
+      "version": "3.37.1",
+      "trustScore": 73.77,
+      "confidence": 95
+    },
+    {
+      "rank": 838,
       "package": "external-editor",
       "version": "3.1.0",
       "trustScore": 73.76,
       "confidence": 95
     },
     {
-      "rank": 838,
+      "rank": 839,
       "package": "chownr",
       "version": "3.0.0",
-      "trustScore": 73.75,
-      "confidence": 95
-    },
-    {
-      "rank": 839,
-      "package": "@react-types/shared",
-      "version": "3.37.1",
       "trustScore": 73.75,
       "confidence": 95
     },
@@ -5889,28 +5889,28 @@
       "rank": 841,
       "package": "babel-plugin-react-native-web",
       "version": "0.22.0",
-      "trustScore": 73.59,
+      "trustScore": 73.61,
       "confidence": 95
     },
     {
       "rank": 842,
-      "package": "nock",
-      "version": "15.0.7",
-      "trustScore": 73.56,
+      "package": "is-descriptor",
+      "version": "3.1.2",
+      "trustScore": 73.58,
       "confidence": 95
     },
     {
       "rank": 843,
-      "package": "is-descriptor",
-      "version": "3.1.2",
-      "trustScore": 73.56,
+      "package": "nock",
+      "version": "15.0.7",
+      "trustScore": 73.57,
       "confidence": 95
     },
     {
       "rank": 844,
       "package": "strip-ansi",
       "version": "8.0.0",
-      "trustScore": 73.55,
+      "trustScore": 73.56,
       "confidence": 95
     },
     {
@@ -5978,64 +5978,64 @@
     },
     {
       "rank": 854,
-      "package": "ts-morph",
-      "version": "28.0.0",
+      "package": "map-obj",
+      "version": "7.0.0",
       "trustScore": 73.46,
       "confidence": 95
     },
     {
       "rank": 855,
+      "package": "decamelize",
+      "version": "7.0.0",
+      "trustScore": 73.45,
+      "confidence": 95
+    },
+    {
+      "rank": 856,
       "package": "walker",
       "version": "1.0.8",
       "trustScore": 73.45,
       "confidence": 95
     },
     {
-      "rank": 856,
-      "package": "decamelize",
-      "version": "7.0.0",
-      "trustScore": 73.44,
-      "confidence": 95
-    },
-    {
       "rank": 857,
-      "package": "map-obj",
-      "version": "7.0.0",
-      "trustScore": 73.44,
-      "confidence": 95
-    },
-    {
-      "rank": 858,
       "package": "split",
       "version": "1.0.1",
       "trustScore": 73.43,
       "confidence": 95
     },
     {
-      "rank": 859,
+      "rank": 858,
       "package": "clean-webpack-plugin",
       "version": "4.0.0",
       "trustScore": 73.41,
       "confidence": 95
     },
     {
-      "rank": 860,
+      "rank": 859,
       "package": "nan",
       "version": "2.30.0",
+      "trustScore": 73.39,
+      "confidence": 95
+    },
+    {
+      "rank": 860,
+      "package": "jsdom",
+      "version": "31.3.0",
       "trustScore": 73.37,
       "confidence": 95
     },
     {
       "rank": 861,
-      "package": "jsdom",
-      "version": "31.3.0",
-      "trustScore": 73.36,
+      "package": "esbuild-wasm",
+      "version": "0.28.2",
+      "trustScore": 73.35,
       "confidence": 95
     },
     {
       "rank": 862,
-      "package": "esbuild-wasm",
-      "version": "0.28.2",
+      "package": "swiper",
+      "version": "14.5.0",
       "trustScore": 73.34,
       "confidence": 95
     },
@@ -6048,22 +6048,22 @@
     },
     {
       "rank": 864,
-      "package": "swiper",
-      "version": "14.5.0",
-      "trustScore": 73.32,
+      "package": "@sentry/react",
+      "version": "11.29.0",
+      "trustScore": 73.26,
       "confidence": 95
     },
     {
       "rank": 865,
-      "package": "@sentry/react",
-      "version": "11.28.0",
-      "trustScore": 73.3,
+      "package": "builtin-modules",
+      "version": "5.5.0",
+      "trustScore": 73.2,
       "confidence": 95
     },
     {
       "rank": 866,
-      "package": "builtin-modules",
-      "version": "5.5.0",
+      "package": "p-cancelable",
+      "version": "5.0.0",
       "trustScore": 73.18,
       "confidence": 95
     },
@@ -6071,105 +6071,105 @@
       "rank": 867,
       "package": "@cypress/react",
       "version": "10.0.2",
-      "trustScore": 73.17,
+      "trustScore": 73.18,
       "confidence": 95
     },
     {
       "rank": 868,
-      "package": "p-cancelable",
-      "version": "5.0.0",
-      "trustScore": 73.16,
-      "confidence": 95
-    },
-    {
-      "rank": 869,
       "package": "object-visit",
       "version": "1.0.1",
       "trustScore": 73.13,
       "confidence": 95
     },
     {
-      "rank": 870,
+      "rank": 869,
       "package": "framer-motion",
       "version": "15.0.3",
+      "trustScore": 73.09,
+      "confidence": 95
+    },
+    {
+      "rank": 870,
+      "package": "react-base16-styling",
+      "version": "0.10.1",
       "trustScore": 73.08,
       "confidence": 95
     },
     {
       "rank": 871,
-      "package": "react-base16-styling",
-      "version": "0.10.1",
+      "package": "@aws-sdk/credential-provider-node",
+      "version": "3.973.2",
       "trustScore": 73.06,
       "confidence": 95
     },
     {
       "rank": 872,
-      "package": "@aws-sdk/credential-provider-node",
-      "version": "3.973.2",
-      "trustScore": 73.05,
+      "package": "@aws-sdk/credential-provider-sso",
+      "version": "3.974.2",
+      "trustScore": 73.06,
       "confidence": 95
     },
     {
       "rank": 873,
-      "package": "@aws-sdk/credential-provider-sso",
-      "version": "3.974.2",
-      "trustScore": 73.05,
-      "confidence": 95
-    },
-    {
-      "rank": 874,
       "package": "min-indent",
       "version": "1.0.1",
       "trustScore": 73.03,
       "confidence": 75
     },
     {
-      "rank": 875,
+      "rank": 874,
       "package": "@react-native/normalize-color",
       "version": "2.1.0",
       "trustScore": 73,
       "confidence": 95
     },
     {
-      "rank": 876,
+      "rank": 875,
       "package": "indent-string",
       "version": "6.0.0",
-      "trustScore": 72.99,
+      "trustScore": 73,
+      "confidence": 95
+    },
+    {
+      "rank": 876,
+      "package": "validate-npm-package-license",
+      "version": "4.0.0",
+      "trustScore": 72.95,
       "confidence": 95
     },
     {
       "rank": 877,
-      "package": "validate-npm-package-license",
-      "version": "4.0.0",
-      "trustScore": 72.94,
+      "package": "on-finished",
+      "version": "2.4.2",
+      "trustScore": 72.83,
       "confidence": 95
     },
     {
       "rank": 878,
-      "package": "on-finished",
-      "version": "2.4.2",
-      "trustScore": 72.82,
+      "package": "nice-try",
+      "version": "5.0.0",
+      "trustScore": 72.83,
       "confidence": 95
     },
     {
       "rank": 879,
-      "package": "nice-try",
-      "version": "5.0.0",
-      "trustScore": 72.82,
-      "confidence": 95
-    },
-    {
-      "rank": 880,
       "package": "connect-history-api-fallback",
       "version": "2.0.0",
       "trustScore": 72.75,
       "confidence": 95
     },
     {
-      "rank": 881,
+      "rank": 880,
       "package": "arr-union",
       "version": "3.1.0",
       "trustScore": 72.75,
+      "confidence": 95
+    },
+    {
+      "rank": 881,
+      "package": "preact",
+      "version": "11.3.0",
+      "trustScore": 72.73,
       "confidence": 95
     },
     {
@@ -6181,9 +6181,9 @@
     },
     {
       "rank": 883,
-      "package": "preact",
-      "version": "11.3.0",
-      "trustScore": 72.72,
+      "package": "import-fresh",
+      "version": "4.0.1",
+      "trustScore": 72.7,
       "confidence": 95
     },
     {
@@ -6195,121 +6195,121 @@
     },
     {
       "rank": 885,
-      "package": "import-fresh",
-      "version": "4.0.1",
-      "trustScore": 72.68,
+      "package": "@react-native-community/cli",
+      "version": "21.1.2",
+      "trustScore": 72.7,
       "confidence": 95
     },
     {
       "rank": 886,
-      "package": "@react-native-community/cli",
-      "version": "21.1.2",
-      "trustScore": 72.68,
+      "package": "react-grid-layout",
+      "version": "3.1.0",
+      "trustScore": 72.57,
       "confidence": 95
     },
     {
       "rank": 887,
       "package": "@react-native/assets",
       "version": "1.0.0",
-      "trustScore": 72.58,
+      "trustScore": 72.57,
       "confidence": 75
     },
     {
       "rank": 888,
       "package": "cli-truncate",
       "version": "6.2.1",
-      "trustScore": 72.55,
+      "trustScore": 72.56,
       "confidence": 95
     },
     {
       "rank": 889,
-      "package": "react-grid-layout",
-      "version": "3.1.0",
-      "trustScore": 72.55,
-      "confidence": 95
-    },
-    {
-      "rank": 890,
       "package": "universalify",
       "version": "2.0.1",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 891,
+      "rank": 890,
       "package": "is-plain-obj",
       "version": "4.1.0",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 892,
+      "rank": 891,
       "package": "mimic-fn",
       "version": "5.0.0",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 893,
+      "rank": 892,
       "package": "capital-case",
       "version": "2.0.0",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 894,
+      "rank": 893,
       "package": "header-case",
       "version": "3.0.0",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 895,
+      "rank": 894,
       "package": "is-string",
       "version": "1.1.1",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 896,
+      "rank": 895,
       "package": "is-date-object",
       "version": "1.1.0",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 897,
+      "rank": 896,
       "package": "is-number-object",
       "version": "1.1.1",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 898,
+      "rank": 897,
       "package": "is-weakref",
       "version": "1.1.1",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 899,
+      "rank": 898,
       "package": "is-arguments",
       "version": "1.2.0",
       "trustScore": 72.5,
       "confidence": 95
     },
     {
-      "rank": 900,
+      "rank": 899,
       "package": "resolve",
       "version": "1.22.14",
-      "trustScore": 72.4,
+      "trustScore": 72.41,
+      "confidence": 95
+    },
+    {
+      "rank": 900,
+      "package": "path-exists",
+      "version": "5.0.0",
+      "trustScore": 72.39,
       "confidence": 95
     },
     {
       "rank": 901,
-      "package": "path-exists",
-      "version": "5.0.0",
-      "trustScore": 72.39,
+      "package": "commander",
+      "version": "15.1.0",
+      "trustScore": 72.37,
       "confidence": 95
     },
     {
@@ -6321,463 +6321,463 @@
     },
     {
       "rank": 903,
-      "package": "commander",
-      "version": "15.1.0",
-      "trustScore": 72.35,
+      "package": "proxy-from-env",
+      "version": "2.1.0",
+      "trustScore": 72.37,
       "confidence": 95
     },
     {
       "rank": 904,
-      "package": "proxy-from-env",
-      "version": "2.1.0",
+      "package": "slice-ansi",
+      "version": "10.0.1",
       "trustScore": 72.35,
       "confidence": 95
     },
     {
       "rank": 905,
-      "package": "@typescript-eslint/eslint-plugin",
-      "version": "8.76.0",
-      "trustScore": 72.34,
+      "package": "autoprefixer",
+      "version": "10.7.1",
+      "trustScore": 72.33,
       "confidence": 95
     },
     {
       "rank": 906,
-      "package": "slice-ansi",
-      "version": "10.0.1",
+      "package": "domelementtype",
+      "version": "3.0.0",
       "trustScore": 72.33,
       "confidence": 95
     },
     {
       "rank": 907,
-      "package": "autoprefixer",
-      "version": "10.7.1",
-      "trustScore": 72.32,
+      "package": "strip-bom",
+      "version": "5.0.0",
+      "trustScore": 72.29,
       "confidence": 95
     },
     {
       "rank": 908,
-      "package": "domelementtype",
-      "version": "3.0.0",
-      "trustScore": 72.32,
+      "package": "axios",
+      "version": "1.22.0",
+      "trustScore": 72.27,
       "confidence": 95
     },
     {
       "rank": 909,
-      "package": "strip-bom",
-      "version": "5.0.0",
-      "trustScore": 72.3,
+      "package": "@typescript-eslint/eslint-plugin",
+      "version": "8.77.0",
+      "trustScore": 72.26,
       "confidence": 95
     },
     {
       "rank": 910,
-      "package": "axios",
-      "version": "1.22.0",
-      "trustScore": 72.25,
-      "confidence": 95
-    },
-    {
-      "rank": 911,
       "package": "is-extendable",
       "version": "1.0.1",
       "trustScore": 72.22,
       "confidence": 95
     },
     {
-      "rank": 912,
+      "rank": 911,
       "package": "@react-native/polyfills",
       "version": "2.0.0",
       "trustScore": 72.15,
       "confidence": 75
     },
     {
-      "rank": 913,
+      "rank": 912,
       "package": "color-support",
       "version": "1.1.3",
       "trustScore": 72.14,
       "confidence": 95
     },
     {
-      "rank": 914,
+      "rank": 913,
       "package": "babel-preset-expo",
       "version": "58.0.31",
-      "trustScore": 72.06,
+      "trustScore": 72.07,
+      "confidence": 95
+    },
+    {
+      "rank": 914,
+      "package": "node-releases",
+      "version": "2.0.70",
+      "trustScore": 72.05,
       "confidence": 95
     },
     {
       "rank": 915,
-      "package": "@nestjs/testing",
-      "version": "12.7.3",
-      "trustScore": 72.04,
+      "package": "react-window",
+      "version": "2.5.7",
+      "trustScore": 72.02,
       "confidence": 95
     },
     {
       "rank": 916,
-      "package": "node-releases",
-      "version": "2.0.70",
-      "trustScore": 72.04,
+      "package": "@nestjs/testing",
+      "version": "12.7.4",
+      "trustScore": 72.01,
       "confidence": 95
     },
     {
       "rank": 917,
       "package": "@nestjs/microservices",
-      "version": "12.7.3",
-      "trustScore": 72.04,
+      "version": "12.7.4",
+      "trustScore": 72.01,
       "confidence": 95
     },
     {
       "rank": 918,
       "package": "@nestjs/websockets",
-      "version": "12.7.3",
-      "trustScore": 72.04,
-      "confidence": 95
-    },
-    {
-      "rank": 919,
-      "package": "react-window",
-      "version": "2.5.7",
+      "version": "12.7.4",
       "trustScore": 72.01,
       "confidence": 95
     },
     {
-      "rank": 920,
+      "rank": 919,
       "package": "strict-uri-encode",
       "version": "2.0.0",
       "trustScore": 71.94,
       "confidence": 95
     },
     {
-      "rank": 921,
+      "rank": 920,
       "package": "emoji-regex",
       "version": "11.0.0",
-      "trustScore": 71.82,
+      "trustScore": 71.84,
       "confidence": 95
     },
     {
-      "rank": 922,
+      "rank": 921,
       "package": "setprototypeof",
       "version": "1.2.0",
       "trustScore": 71.77,
       "confidence": 95
     },
     {
-      "rank": 923,
+      "rank": 922,
       "package": "dom-serializer",
       "version": "3.2.0",
-      "trustScore": 71.74,
+      "trustScore": 71.76,
       "confidence": 95
     },
     {
-      "rank": 924,
+      "rank": 923,
       "package": "resolve-from",
       "version": "5.0.0",
       "trustScore": 71.69,
       "confidence": 95
     },
     {
-      "rank": 925,
+      "rank": 924,
       "package": "node-gyp",
       "version": "13.2.0",
+      "trustScore": 71.68,
+      "confidence": 95
+    },
+    {
+      "rank": 925,
+      "package": "use-debounce",
+      "version": "10.1.1",
       "trustScore": 71.66,
       "confidence": 95
     },
     {
       "rank": 926,
-      "package": "use-debounce",
-      "version": "10.1.1",
-      "trustScore": 71.65,
-      "confidence": 95
-    },
-    {
-      "rank": 927,
       "package": "buffer-from",
       "version": "1.1.2",
       "trustScore": 71.63,
       "confidence": 95
     },
     {
-      "rank": 928,
+      "rank": 927,
       "package": "react-intersection-observer",
       "version": "11.0.1",
-      "trustScore": 71.6,
+      "trustScore": 71.61,
+      "confidence": 95
+    },
+    {
+      "rank": 928,
+      "package": "camelcase",
+      "version": "10.0.1",
+      "trustScore": 71.56,
       "confidence": 95
     },
     {
       "rank": 929,
-      "package": "camelcase",
-      "version": "10.0.1",
+      "package": "pathval",
+      "version": "3.0.2",
       "trustScore": 71.55,
       "confidence": 95
     },
     {
       "rank": 930,
-      "package": "pathval",
-      "version": "3.0.2",
-      "trustScore": 71.54,
-      "confidence": 95
-    },
-    {
-      "rank": 931,
       "package": "type-detect",
       "version": "4.1.0",
       "trustScore": 71.5,
       "confidence": 95
     },
     {
-      "rank": 932,
+      "rank": 931,
       "package": "is-regex",
       "version": "1.2.1",
       "trustScore": 71.5,
       "confidence": 95
     },
     {
-      "rank": 933,
+      "rank": 932,
       "package": "global-dirs",
       "version": "4.0.0",
       "trustScore": 71.5,
       "confidence": 95
     },
     {
-      "rank": 934,
+      "rank": 933,
       "package": "mimic-response",
       "version": "4.0.0",
       "trustScore": 71.39,
       "confidence": 95
     },
     {
-      "rank": 935,
+      "rank": 934,
       "package": "functional-red-black-tree",
       "version": "1.0.1",
       "trustScore": 71.33,
       "confidence": 95
     },
     {
-      "rank": 936,
+      "rank": 935,
       "package": "prr",
       "version": "1.0.1",
       "trustScore": 71.27,
       "confidence": 95
     },
     {
-      "rank": 937,
+      "rank": 936,
       "package": "@grafana/data",
       "version": "13.4.0",
+      "trustScore": 71.19,
+      "confidence": 95
+    },
+    {
+      "rank": 937,
+      "package": "ts-dedent",
+      "version": "2.3.0",
       "trustScore": 71.17,
       "confidence": 95
     },
     {
       "rank": 938,
-      "package": "ts-dedent",
-      "version": "2.3.0",
-      "trustScore": 71.16,
+      "package": "@tootallnate/once",
+      "version": "3.0.1",
+      "trustScore": 71.07,
       "confidence": 95
     },
     {
       "rank": 939,
-      "package": "@tootallnate/once",
-      "version": "3.0.1",
-      "trustScore": 71.06,
+      "package": "react-i18next",
+      "version": "18.0.4",
+      "trustScore": 71.03,
       "confidence": 95
     },
     {
       "rank": 940,
-      "package": "@nestjs/common",
-      "version": "12.7.3",
-      "trustScore": 71.04,
-      "confidence": 95
-    },
-    {
-      "rank": 941,
-      "package": "@nestjs/core",
-      "version": "12.7.3",
-      "trustScore": 71.04,
-      "confidence": 95
-    },
-    {
-      "rank": 942,
-      "package": "react-i18next",
-      "version": "18.0.4",
+      "package": "lru-cache",
+      "version": "11.6.4",
       "trustScore": 71.02,
       "confidence": 95
     },
     {
-      "rank": 943,
-      "package": "lru-cache",
-      "version": "11.6.4",
-      "trustScore": 71,
+      "rank": 941,
+      "package": "@nestjs/common",
+      "version": "12.7.4",
+      "trustScore": 71.01,
       "confidence": 95
     },
     {
-      "rank": 944,
+      "rank": 942,
+      "package": "@nestjs/core",
+      "version": "12.7.4",
+      "trustScore": 71.01,
+      "confidence": 95
+    },
+    {
+      "rank": 943,
       "package": "inherits",
       "version": "2.0.4",
       "trustScore": 71,
       "confidence": 95
     },
     {
-      "rank": 945,
+      "rank": 944,
       "package": "@colors/colors",
       "version": "1.6.1",
-      "trustScore": 70.94,
+      "trustScore": 70.95,
       "confidence": 95
     },
     {
-      "rank": 946,
+      "rank": 945,
       "package": "once",
       "version": "1.4.0",
       "trustScore": 70.91,
       "confidence": 95
     },
     {
-      "rank": 947,
+      "rank": 946,
       "package": "get-stdin",
       "version": "10.0.0",
-      "trustScore": 70.87,
+      "trustScore": 70.88,
       "confidence": 95
     },
     {
-      "rank": 948,
+      "rank": 947,
       "package": "unpipe",
       "version": "1.0.0",
       "trustScore": 70.79,
       "confidence": 75
     },
     {
-      "rank": 949,
+      "rank": 948,
       "package": "dot-prop",
       "version": "10.2.0",
-      "trustScore": 70.59,
+      "trustScore": 70.61,
+      "confidence": 95
+    },
+    {
+      "rank": 949,
+      "package": "wrap-ansi",
+      "version": "11.0.0",
+      "trustScore": 70.58,
       "confidence": 95
     },
     {
       "rank": 950,
-      "package": "wrap-ansi",
-      "version": "11.0.0",
-      "trustScore": 70.56,
+      "package": "memfs",
+      "version": "4.80.1",
+      "trustScore": 70.54,
       "confidence": 95
     },
     {
       "rank": 951,
-      "package": "memfs",
-      "version": "4.80.1",
-      "trustScore": 70.52,
-      "confidence": 95
-    },
-    {
-      "rank": 952,
       "package": "deep-equal",
       "version": "2.2.3",
       "trustScore": 70.5,
       "confidence": 95
     },
     {
-      "rank": 953,
+      "rank": 952,
       "package": "strip-final-newline",
       "version": "4.0.0",
       "trustScore": 70.5,
       "confidence": 95
     },
     {
-      "rank": 954,
+      "rank": 953,
       "package": "is-symbol",
       "version": "1.1.1",
       "trustScore": 70.5,
       "confidence": 95
     },
     {
-      "rank": 955,
+      "rank": 954,
       "package": "to-readable-stream",
       "version": "4.0.0",
       "trustScore": 70.5,
       "confidence": 95
     },
     {
-      "rank": 956,
+      "rank": 955,
       "package": "bail",
       "version": "2.0.2",
       "trustScore": 70.46,
       "confidence": 95
     },
     {
-      "rank": 957,
+      "rank": 956,
       "package": "p-try",
       "version": "3.0.0",
-      "trustScore": 70.44,
+      "trustScore": 70.43,
       "confidence": 95
     },
     {
-      "rank": 958,
+      "rank": 957,
       "package": "core-util-is",
       "version": "1.0.3",
       "trustScore": 70.39,
       "confidence": 95
     },
     {
-      "rank": 959,
+      "rank": 958,
       "package": "shebang-regex",
       "version": "4.0.0",
       "trustScore": 70.39,
       "confidence": 95
     },
     {
-      "rank": 960,
+      "rank": 959,
       "package": "is-generator-fn",
       "version": "3.0.0",
       "trustScore": 70.39,
       "confidence": 95
     },
     {
-      "rank": 961,
+      "rank": 960,
       "package": "arrify",
       "version": "3.0.0",
       "trustScore": 70.3,
       "confidence": 95
     },
     {
-      "rank": 962,
+      "rank": 961,
       "package": "unique-string",
       "version": "3.0.0",
-      "trustScore": 70.29,
+      "trustScore": 70.28,
       "confidence": 95
     },
     {
-      "rank": 963,
+      "rank": 962,
       "package": "setimmediate",
       "version": "1.0.5",
       "trustScore": 70.17,
       "confidence": 95
     },
     {
-      "rank": 964,
+      "rank": 963,
       "package": "google-auth-library",
       "version": "11.4.1",
-      "trustScore": 70.09,
+      "trustScore": 70.1,
+      "confidence": 95
+    },
+    {
+      "rank": 964,
+      "package": "sweetalert2",
+      "version": "11.26.28",
+      "trustScore": 70.1,
       "confidence": 95
     },
     {
       "rank": 965,
-      "package": "sweetalert2",
-      "version": "11.26.28",
-      "trustScore": 70.09,
+      "package": "file-type",
+      "version": "22.4.0",
+      "trustScore": 70.06,
       "confidence": 95
     },
     {
       "rank": 966,
-      "package": "file-type",
-      "version": "22.4.0",
+      "package": "ws",
+      "version": "8.23.4",
       "trustScore": 70.05,
       "confidence": 95
     },
     {
       "rank": 967,
-      "package": "ws",
-      "version": "8.23.4",
-      "trustScore": 70.03,
+      "package": "call-bind",
+      "version": "1.0.9",
+      "trustScore": 70.01,
       "confidence": 95
     },
     {
       "rank": 968,
-      "package": "call-bind",
-      "version": "1.0.9",
+      "package": "ts-morph",
+      "version": "29.0.1",
       "trustScore": 70,
       "confidence": 95
     },
@@ -6813,14 +6813,14 @@
       "rank": 973,
       "package": "resolve-cwd",
       "version": "3.0.0",
-      "trustScore": 69.71,
+      "trustScore": 69.7,
       "confidence": 95
     },
     {
       "rank": 974,
       "package": "supports-color",
       "version": "11.0.0",
-      "trustScore": 69.52,
+      "trustScore": 69.54,
       "confidence": 95
     },
     {
@@ -6848,14 +6848,14 @@
       "rank": 978,
       "package": "node-notifier",
       "version": "12.1.0",
-      "trustScore": 69.44,
+      "trustScore": 69.45,
       "confidence": 95
     },
     {
       "rank": 979,
       "package": "side-channel",
       "version": "1.1.1",
-      "trustScore": 69.18,
+      "trustScore": 69.19,
       "confidence": 95
     },
     {
@@ -6869,35 +6869,35 @@
       "rank": 981,
       "package": "@grafana/ui",
       "version": "100.0.0",
-      "trustScore": 69.02,
+      "trustScore": 69.03,
       "confidence": 95
     },
     {
       "rank": 982,
       "package": "file-entry-cache",
       "version": "11.1.7",
-      "trustScore": 68.78,
+      "trustScore": 68.8,
       "confidence": 95
     },
     {
       "rank": 983,
       "package": "filesize",
       "version": "11.0.39",
-      "trustScore": 68.76,
+      "trustScore": 68.77,
       "confidence": 95
     },
     {
       "rank": 984,
       "package": "react-toastify",
       "version": "11.2.0",
-      "trustScore": 68.73,
+      "trustScore": 68.75,
       "confidence": 95
     },
     {
       "rank": 985,
       "package": "cssesc",
       "version": "3.0.0",
-      "trustScore": 68.64,
+      "trustScore": 68.63,
       "confidence": 95
     },
     {
@@ -6953,14 +6953,14 @@
       "rank": 993,
       "package": "sharp",
       "version": "0.35.6",
-      "trustScore": 68.31,
+      "trustScore": 68.32,
       "confidence": 95
     },
     {
       "rank": 994,
       "package": "react-use",
       "version": "17.6.1",
-      "trustScore": 67.9,
+      "trustScore": 67.91,
       "confidence": 95
     },
     {
@@ -6974,35 +6974,35 @@
       "rank": 996,
       "package": "got",
       "version": "16.3.2",
-      "trustScore": 67.35,
+      "trustScore": 67.37,
       "confidence": 95
     },
     {
       "rank": 997,
       "package": "glob",
       "version": "15.0.9",
-      "trustScore": 67.03,
+      "trustScore": 67.04,
       "confidence": 95
     },
     {
       "rank": 998,
       "package": "googleapis",
       "version": "191.0.0",
-      "trustScore": 65.99,
+      "trustScore": 66,
       "confidence": 95
     },
     {
       "rank": 999,
       "package": "is-core-module",
       "version": "2.19.0",
-      "trustScore": 65.57,
+      "trustScore": 65.58,
       "confidence": 95
     },
     {
       "rank": 1000,
       "package": "object-inspect",
       "version": "1.14.0",
-      "trustScore": 63.94,
+      "trustScore": 63.96,
       "confidence": 95
     }
   ],
