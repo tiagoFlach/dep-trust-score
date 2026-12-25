@@ -1,6 +1,6 @@
 # NPM Top 1000 - Trust Score Ranking
 
-- Generated at: 2026-12-24T04:40:46.740Z
+- Generated at: 2026-12-25T04:21:34.526Z
 - Input packages: 1000
 - Ranked packages: 1000
 - Errors: 0
@@ -19,13 +19,13 @@
 | 8 | prismjs | 1.30.0 | 88.5 | 95 |
 | 9 | @storybook/channel-websocket | 7.6.17 | 88.25 | 95 |
 | 10 | mjml-migrate | 4.18.0 | 88.25 | 95 |
-| 11 | zustand | 5.1.1 | 88.03 | 95 |
+| 11 | zustand | 5.1.1 | 88.04 | 95 |
 | 12 | @nrwl/tao | 19.8.4 | 88 | 95 |
 | 13 | @nrwl/cli | 15.9.3 | 88 | 95 |
 | 14 | @nrwl/jest | 19.8.4 | 88 | 95 |
 | 15 | lit-element | 4.2.2 | 88 | 95 |
 | 16 | @nrwl/storybook | 19.8.4 | 88 | 95 |
 | 17 | @nrwl/react | 19.8.4 | 88 | 95 |
-| 18 | graphql | 17.1.0 | 87.93 | 95 |
-| 19 | @docusaurus/utils-common | 3.10.2 | 87.78 | 95 |
+| 18 | graphql | 17.1.0 | 87.94 | 95 |
+| 19 | @docusaurus/utils-common | 3.10.2 | 87.79 | 95 |
 | 20 | @vue/cli-plugin-typescript | 5.0.9 | 87.75 | 95 |
