@@ -1,6 +1,6 @@
 # NPM Top 1000 - Trust Score Ranking
 
-- Generated at: 2026-12-26T04:20:07.703Z
+- Generated at: 2026-12-27T03:59:27.029Z
 - Input packages: 1000
 - Ranked packages: 1000
 - Errors: 0
@@ -10,22 +10,22 @@
 | Rank | Package | Version | Trust Score | Confidence |
 |---:|---|---|---:|---:|
 | 1 | react-bootstrap | 2.10.10 | 92.75 | 95 |
-| 2 | @mdx-js/react | 3.1.1 | 89.75 | 95 |
-| 3 | @mdx-js/loader | 3.1.1 | 89.75 | 95 |
-| 4 | jest-get-type | 29.6.3 | 89.25 | 95 |
-| 5 | @nrwl/js | 19.8.4 | 89.25 | 95 |
-| 6 | diff-sequences | 29.6.3 | 89 | 95 |
-| 7 | rxjs | 7.8.2 | 88.75 | 95 |
-| 8 | prismjs | 1.30.0 | 88.5 | 95 |
-| 9 | @storybook/channel-websocket | 7.6.17 | 88.25 | 95 |
-| 10 | mjml-migrate | 4.18.0 | 88.25 | 95 |
-| 11 | zustand | 5.1.1 | 88.06 | 95 |
-| 12 | @nrwl/tao | 19.8.4 | 88 | 95 |
-| 13 | @nrwl/cli | 15.9.3 | 88 | 95 |
-| 14 | @nrwl/jest | 19.8.4 | 88 | 95 |
-| 15 | lit-element | 4.2.2 | 88 | 95 |
-| 16 | @nrwl/storybook | 19.8.4 | 88 | 95 |
-| 17 | @nrwl/react | 19.8.4 | 88 | 95 |
-| 18 | graphql | 17.1.0 | 87.95 | 95 |
-| 19 | @docusaurus/utils-common | 3.10.2 | 87.81 | 95 |
-| 20 | @vue/cli-plugin-typescript | 5.0.9 | 87.75 | 95 |
+| 2 | @chakra-ui/hooks | 2.4.2 | 90 | 95 |
+| 3 | @mdx-js/react | 3.1.1 | 89.75 | 95 |
+| 4 | @mdx-js/loader | 3.1.1 | 89.75 | 95 |
+| 5 | jest-get-type | 29.6.3 | 89.25 | 95 |
+| 6 | @nrwl/js | 19.8.4 | 89.25 | 95 |
+| 7 | diff-sequences | 29.6.3 | 89 | 95 |
+| 8 | rxjs | 7.8.2 | 88.75 | 95 |
+| 9 | prismjs | 1.30.0 | 88.5 | 95 |
+| 10 | @storybook/channel-websocket | 7.6.17 | 88.25 | 95 |
+| 11 | mjml-migrate | 4.18.0 | 88.25 | 95 |
+| 12 | zustand | 5.1.1 | 88.07 | 95 |
+| 13 | @nrwl/tao | 19.8.4 | 88 | 95 |
+| 14 | @nrwl/cli | 15.9.3 | 88 | 95 |
+| 15 | @nrwl/jest | 19.8.4 | 88 | 95 |
+| 16 | @chakra-ui/react-utils | 2.0.11 | 88 | 95 |
+| 17 | @chakra-ui/icon | 3.2.0 | 88 | 95 |
+| 18 | lit-element | 4.2.2 | 88 | 95 |
+| 19 | @chakra-ui/color-mode | 2.2.0 | 88 | 95 |
+| 20 | @chakra-ui/close-button | 2.1.1 | 88 | 95 |
