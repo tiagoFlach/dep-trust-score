@@ -1,6 +1,6 @@
 # NPM Top 1000 - Trust Score Ranking
 
-- Generated at: 2026-12-29T05:42:45.141Z
+- Generated at: 2026-12-30T04:43:33.983Z
 - Input packages: 1000
 - Ranked packages: 1000
 - Errors: 0
@@ -20,7 +20,7 @@
 | 9 | prismjs | 1.30.0 | 88.5 | 95 |
 | 10 | @storybook/channel-websocket | 7.6.17 | 88.25 | 95 |
 | 11 | mjml-migrate | 4.18.0 | 88.25 | 95 |
-| 12 | zustand | 5.1.1 | 88.1 | 95 |
+| 12 | zustand | 5.1.1 | 88.11 | 95 |
 | 13 | @nrwl/tao | 19.8.4 | 88 | 95 |
 | 14 | @nrwl/cli | 15.9.3 | 88 | 95 |
 | 15 | @chakra-ui/icon | 3.2.0 | 88 | 95 |
